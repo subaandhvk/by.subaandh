@@ -1,10 +1,10 @@
-# reel-1-17-floors: script (DRAFT 3, 17 Dec 2026: built on the owner's lines, one gap left)
+# reel-1-17-floors: script (DRAFT 4, 17 Dec 2026: complete, voiceover to record)
 
 - **Working title:** "Why I ignore this escalator"
 - **Pillar:** random thoughts (category `thoughts`): the owner's twist says it is *not* about fitness
 - **Format:** your voiceover, recorded later on its own (`vo/`), over the commute footage. No talking to camera in these
   clips, so this reel overrides the style for itself only: `"face_led": false`; boxed captions on the voiceover stay on.
-- **Length:** 49 spoken words + the payoff (10–14 words) → about 27–28 s at your 135 WPM, plus a 2 s end card (~30 s total: short is good for skip rate).
+- **Length:** 63 spoken words → about 28 s at your 135 WPM, plus a 2 s end card (~30 s total: short is good for skip rate).
 - **Two open loops:** frame 0 asks *why*; at 4 s "not for fitness" kills the obvious answer; "one thing the lift never
   does" promises a specific answer; the floors count up while it's held back; it lands as the door opens at the top.
 
@@ -13,7 +13,7 @@
 > 2. ✅ The owner's lines (17 Dec 2026), kept as written, contractions added for speech: "I climb seventeen floors every
 >    day, and people think I'm crazy." · "But I don't do it for fitness." · "…one thing the lift never does" ·
 >    "What's your version of the seventeen floors?"
-> 3. ❓ **Missing: what is the one thing the lift never does?** (beat 5). Your words, true for you. The script holds the slot.
+> 3. ✅ Chosen by the owner 17 Dec 2026: the lift never gives a **win before work**.
 > 4. Dropped from draft 2: "the only workout I never skip" (it contradicts "not for fitness").
 
 ## Hook (frame 0)
@@ -31,7 +31,7 @@
 | 2 Twist | 4–6 s | `095758` crowd on the stairs · 2 → 5 | **It's not the legs.** | But I don't do it for fitness. |
 | 3 Promise | 6–10 s | `101255` street exit stairs · 4 → 7, `101703` stairwell · 1 → 3 | **The lift can't do this.** | I do it for one thing the lift never does. |
 | 4 Climb | 10–17 s | `101852` floor-8 sign · 1 → 4, `101946` floor 12 (flip 180°) · 1 → 4, `102031` floor 15 · 2 → 5 | **Floor 8** → **Floor 12** → **Floor 15 · *almost*** (each on its number) | Floor eight. Floor twelve. By fifteen, every part of me wants that lift. |
-| 5 Payoff | 17–24 s | `102042` floor 16 → last flight → hand opens the door · 0 → 9 | **[3–5 words, your answer, revealed as the door opens]** | **[YOUR LINE: what the lift never does, 10–14 words]** |
+| 5 Payoff | 17–24 s | `102042` floor 16 → last flight → hand opens the door · 0 → 9 | **17 wins before work.** ("17" in the accent, revealed as the door opens) | The lift never gives me a win before work. The stairs give me seventeen. |
 | 6 Ask | 24–28 s | `102042` the open door / landing · 9 → 13 | **Your 17 floors = ?** | So, what's your version of the seventeen floors? |
 | End card | 2 s | (brand card) | **Comment yours** ("yours" in the accent), then a fade back into frame 0 | (none) |
 
@@ -53,7 +53,7 @@ But I don't do it for fitness. //
 I do it for one thing / the lift never does. //
 Floor eight. // Floor twelve. //
 By fifteen, / every part of me wants that lift. //
-[YOUR LINE: what the lift never does] //
+The lift never gives me a win before work. / The stairs give me seventeen. //
 So, / what's your version of the seventeen floors?
 ```
 
@@ -82,9 +82,9 @@ Save as `reels/reel-1-17-floors/vo/vo.wav` (or `.m4a`); `vo_2`, `vo_3` for the o
 Building notes: the horizontal clips need a 9:16 window placed on your face (`broll` `x`/`zoom`); `101946` must be
 rotated 180°; the 120 fps clips play at normal speed unless we choose slow motion for the floor-15 moment.
 
-## Posting package (draft, finish once the payoff is in)
+## Posting package (draft)
 
-- **Instagram / TikTok caption:** I climb 17 floors every day. Not for fitness. [one line: the payoff] What's your version of the 17 floors? #takethestairs #dailyhabits #mindset #expatlife #officelife
+- **Instagram / TikTok caption:** I climb 17 floors every day. Not for fitness. The lift never gives me a win before work. The stairs give me seventeen. What's your version of the 17 floors? #takethestairs #dailyhabits #mindset #expatlife #officelife
 - **YouTube Shorts title:** Why I ignore this escalator (17 floors)
 - **Pinned comment:** What's your 17 floors? The small hard thing you choose every day 👇
 

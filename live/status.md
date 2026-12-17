@@ -18,7 +18,7 @@ Figures the owner has approved, one row per figure and post. Anything not here i
 | id | title | state | posted | views | skip rate | avg watch | saves | sends | follows |
 |---|---|---|---|---|---|---|---|---|---|
 | by-00-example | example spec, not a post | example | – | | | | | | |
-| reel-1-17-floors | Why I ignore this escalator (working) | script draft 3 (owner's lines), payoff line missing; voiceover later | – | | | | | | |
+| reel-1-17-floors | Why I ignore this escalator (working) | script draft 4 complete; voiceover later | – | | | | | | |
 
 ## Next up
 - reel-1-17-floors: owner records the voiceover (SCRIPT.md → Teleprompter), uploads to reels/reel-1-17-floors/vo/.
