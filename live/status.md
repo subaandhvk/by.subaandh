@@ -18,10 +18,10 @@ Figures the owner has approved, one row per figure and post. Anything not here i
 | id | title | state | posted | views | skip rate | avg watch | saves | sends | follows |
 |---|---|---|---|---|---|---|---|---|---|
 | by-00-example | example spec, not a post | example | – | | | | | | |
-| reel-1-17-floors | Why I ignore this escalator (working) | script draft 1, waiting for 3 confirmations + voiceover | – | | | | | | |
+| reel-1-17-floors | Why I ignore this escalator (working) | script draft 2, ready to record the voiceover | – | | | | | | |
 
 ## Next up
-- reel-1-17-floors: owner confirms the reason, floor 17 daily, escalator; records the voiceover (SCRIPT.md).
+- reel-1-17-floors: owner records the voiceover (SCRIPT.md → Teleprompter), uploads to reels/reel-1-17-floors/vo/.
 
 ## Change log
 - 2026-12-17: engine account granted on gs://by_subaandh; reel-1-17-floors footage copied to reels/reel-1-17-floors/takes/.

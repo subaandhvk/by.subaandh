@@ -1,4 +1,4 @@
-# reel-1-17-floors: script (DRAFT 1, 17 Dec 2026)
+# reel-1-17-floors: script (DRAFT 2, 17 Dec 2026: ready to record)
 
 - **Working title:** "Why I ignore this escalator"
 - **Pillar:** fitness (category `fitness`)
@@ -9,9 +9,9 @@
   the door opens at the top; the end card loops back into the same question.
 
 > **To confirm before recording** (I only know what the footage shows):
-> 1. **The reason you take the stairs** (the payoff line, beat 5). Drafted as "sitting all day, the only workout I never skip": replace with yours.
-> 2. Your desk/office is on **floor 17**, and you do this **every morning** (the footage shows floors 8, 12, 15, 16 and a door at the top).
-> 3. The moving stairs on the left of the first clip are an **escalator**. If not, use hook B.
+> 1. ✅ Chosen 17 Dec 2026 (owner asked for the best option): **the only workout I never skip**. Say it only if it's true for you; the "nine hours" figure was dropped (not confirmed).
+> 2. ✅ Confirmed 17 Dec 2026: your desk is on **floor 17**, and you climb it **every day**.
+> 3. ✅ Confirmed 17 Dec 2026: the moving stairs in the first clip are an **escalator** (hook A stays).
 
 ## Hook (frame 0): options, rated
 
@@ -30,7 +30,7 @@
 | 2 Stakes | 3–8 s | `095758` crowd on the stairs · 2 → 6, `101255` street exit stairs · 4 → 8 | **Not once.** | Not in the metro. Not at the exit. Not at work. |
 | 3 Destination | 8–11 s | `101703` stairwell, first flights · 1 → 5 | **Destination: floor 17.** ("17" in the accent) | Because my desk is on the seventeenth floor. |
 | 4 Climb | 11–22 s | `101852` selfie at the floor-8 sign · 1 → 4, `101946` floor 12 (flip 180°) · 1 → 4, `102031` floor 15 · 2 → 5 | **Floor 8 · easy** → **Floor 12 · hmm** → **Floor 15 · *why?*** (each on its number) | Floor eight, I feel great. Floor twelve, less great. Floor fifteen, I'm asking the same thing you are. Why? |
-| 5 Payoff | 22–31 s | `102042` floor 16 → last flight → hand opens the door · 0 → 9 | **The gym I *never* skip.** (lands as the door opens) | **[confirm]** Because I sit for nine hours a day, and this is the only workout I never skip. |
+| 5 Payoff | 22–31 s | `102042` floor 16 → last flight → hand opens the door · 0 → 9 | **The gym I *never* skip.** (lands as the door opens) | Because I sit at a desk all day, and this is the only workout I never skip. |
 | 6 Ask | 31–35 s | `102042` the open door / landing · 9 → 13 | **Would you?** | Would you climb seventeen floors every morning? Comment stairs if you would. |
 | End card | 2 s | (brand card) | **Comment STAIRS** ("STAIRS" in the accent), then a fade back into frame 0 | (none) |
 
@@ -52,7 +52,7 @@ Because my desk is on the seventeenth floor. //
 Floor eight, / I feel great. //
 Floor twelve, / less great. //
 Floor fifteen, / I'm asking the same thing you are. / Why? //
-Because I sit for nine hours a day, / and this is the only workout I never skip. //
+Because I sit at a desk all day, / and this is the only workout I never skip. //
 Would you climb seventeen floors every morning? / Comment stairs if you would.
 ```
 
