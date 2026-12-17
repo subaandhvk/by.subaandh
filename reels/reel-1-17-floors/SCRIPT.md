@@ -1,63 +1,64 @@
-# reel-1-17-floors: script (DRAFT 2, 17 Dec 2026: ready to record)
+# reel-1-17-floors: script (DRAFT 3, 17 Dec 2026: built on the owner's lines, one gap left)
 
 - **Working title:** "Why I ignore this escalator"
-- **Pillar:** fitness (category `fitness`)
-- **Format:** your voiceover (recorded on its own, `vo/`) over the commute footage. No talking to camera in these
-  clips, so this reel overrides the style for itself only: `"face_led": false`, boxed captions on the voiceover stay on.
-- **Length:** ~79 spoken words → about 35 s at your 135 WPM, plus a 2 s end card.
-- **The open loop:** frame 0 asks *why*; the floors count up while the answer is held back; the reason lands only when
-  the door opens at the top; the end card loops back into the same question.
+- **Pillar:** random thoughts (category `thoughts`): the owner's twist says it is *not* about fitness
+- **Format:** your voiceover, recorded later on its own (`vo/`), over the commute footage. No talking to camera in these
+  clips, so this reel overrides the style for itself only: `"face_led": false`; boxed captions on the voiceover stay on.
+- **Length:** 49 spoken words + the payoff (10–14 words) → about 27–28 s at your 135 WPM, plus a 2 s end card (~30 s total: short is good for skip rate).
+- **Two open loops:** frame 0 asks *why*; at 4 s "not for fitness" kills the obvious answer; "one thing the lift never
+  does" promises a specific answer; the floors count up while it's held back; it lands as the door opens at the top.
 
-> **To confirm before recording** (I only know what the footage shows):
-> 1. ✅ Chosen 17 Dec 2026 (owner asked for the best option): **the only workout I never skip**. Say it only if it's true for you; the "nine hours" figure was dropped (not confirmed).
-> 2. ✅ Confirmed 17 Dec 2026: your desk is on **floor 17**, and you climb it **every day**.
-> 3. ✅ Confirmed 17 Dec 2026: the moving stairs in the first clip are an **escalator** (hook A stays).
+> **Facts:**
+> 1. ✅ Confirmed 17 Dec 2026: desk on **floor 17**, climbed **every day**; the first clip shows an **escalator**.
+> 2. ✅ The owner's lines (17 Dec 2026), kept as written, contractions added for speech: "I climb seventeen floors every
+>    day, and people think I'm crazy." · "But I don't do it for fitness." · "…one thing the lift never does" ·
+>    "What's your version of the seventeen floors?"
+> 3. ❓ **Missing: what is the one thing the lift never does?** (beat 5). Your words, true for you. The script holds the slot.
+> 4. Dropped from draft 2: "the only workout I never skip" (it contradicts "not for fitness").
 
-## Hook (frame 0): options, rated
+## Hook (frame 0)
 
 | | on screen (frame 0) | rating | why |
 |---|---|---|---|
-| **A, winner** | **Why I ignore this escalator.** | 8/10 | a direct question with the escalator visible right there; the whole reel answers it; on the replay it reads as a joke you're now in on |
-| B | 17 floors. No lift. | 7.5/10 | clear stakes and a number, but no question, so less pull to stay |
-| C | Floor 17 is the reward. | 5/10 | vague, gives away the ending |
-| D | I walk past every lift. | 6/10 | a statement, no tension |
+| **A, winner** | **Why I ignore this escalator.** | 8/10 | a question with the escalator in shot; your spoken line ("people think I'm crazy") raises the stakes instead of repeating it |
+| B | 17 floors. Every day. | 7.5/10 | stakes and a number, no question |
 
 ## The script
 
 | # | time | footage (clip · in → out) | on screen (suspense text, NOT the spoken words) | voiceover (say this) |
 |---|---|---|---|---|
-| 1 Hook | 0–3 s | `095152` metro stairs POV, escalator on the left · 0.0 → 3.5 | **Why I ignore this *escalator*.** (built word by word, "escalator" in the accent) | There's an escalator right next to me. I'm not taking it. |
-| 2 Stakes | 3–8 s | `095758` crowd on the stairs · 2 → 6, `101255` street exit stairs · 4 → 8 | **Not once.** | Not in the metro. Not at the exit. Not at work. |
-| 3 Destination | 8–11 s | `101703` stairwell, first flights · 1 → 5 | **Destination: floor 17.** ("17" in the accent) | Because my desk is on the seventeenth floor. |
-| 4 Climb | 11–22 s | `101852` selfie at the floor-8 sign · 1 → 4, `101946` floor 12 (flip 180°) · 1 → 4, `102031` floor 15 · 2 → 5 | **Floor 8 · easy** → **Floor 12 · hmm** → **Floor 15 · *why?*** (each on its number) | Floor eight, I feel great. Floor twelve, less great. Floor fifteen, I'm asking the same thing you are. Why? |
-| 5 Payoff | 22–31 s | `102042` floor 16 → last flight → hand opens the door · 0 → 9 | **The gym I *never* skip.** (lands as the door opens) | Because I sit at a desk all day, and this is the only workout I never skip. |
-| 6 Ask | 31–35 s | `102042` the open door / landing · 9 → 13 | **Would you?** | Would you climb seventeen floors every morning? Comment stairs if you would. |
-| End card | 2 s | (brand card) | **Comment STAIRS** ("STAIRS" in the accent), then a fade back into frame 0 | (none) |
+| 1 Hook | 0–4 s | `095152` metro stairs POV, escalator on the left · 0.0 → 4.0 | **Why I ignore this *escalator*.** (built word by word, "escalator" in the accent) | I climb seventeen floors every day, and people think I'm crazy. |
+| 2 Twist | 4–6 s | `095758` crowd on the stairs · 2 → 5 | **It's not the legs.** | But I don't do it for fitness. |
+| 3 Promise | 6–10 s | `101255` street exit stairs · 4 → 7, `101703` stairwell · 1 → 3 | **The lift can't do this.** | I do it for one thing the lift never does. |
+| 4 Climb | 10–17 s | `101852` floor-8 sign · 1 → 4, `101946` floor 12 (flip 180°) · 1 → 4, `102031` floor 15 · 2 → 5 | **Floor 8** → **Floor 12** → **Floor 15 · *almost*** (each on its number) | Floor eight. Floor twelve. By fifteen, every part of me wants that lift. |
+| 5 Payoff | 17–24 s | `102042` floor 16 → last flight → hand opens the door · 0 → 9 | **[3–5 words, your answer, revealed as the door opens]** | **[YOUR LINE: what the lift never does, 10–14 words]** |
+| 6 Ask | 24–28 s | `102042` the open door / landing · 9 → 13 | **Your 17 floors = ?** | So, what's your version of the seventeen floors? |
+| End card | 2 s | (brand card) | **Comment yours** ("yours" in the accent), then a fade back into frame 0 | (none) |
 
 Why it holds attention:
-- **Frame 0 is a question with the answer in shot:** the escalator is right there, so the viewer wants the reason.
-- **The floor counter is a progress bar:** 8 → 12 → 15 makes people stay to see 17. Line 4 asks the viewer's own question out loud ("Why?") and still doesn't answer it.
-- **The reason lands on the door opening,** the only "arrival" picture in the footage. Nothing before it gives it away.
-- **The loop:** the end card fades into "Why I ignore this escalator." On the replay the viewer knows the answer, so they watch it as a quiet flex.
+- **0–4 s:** a question on screen and social stakes in your voice ("people think I'm crazy"): two reasons not to swipe.
+- **4 s, the twist:** "not for fitness" deletes the answer the viewer already guessed. This is where most of the skip rate is won.
+- **6 s, the promise:** "one thing the lift never does" tells them a specific answer exists. They stay for it.
+- **10–17 s:** the floor numbers are a progress bar towards 17.
+- **The door:** the answer lands on the only arrival picture in the footage. The end card loops back to "Why I ignore this escalator", so a replay reads differently.
 
-## Teleprompter (paste-ready voiceover)
+## Teleprompter (paste-ready voiceover, record later)
 
 Record in a quiet room, phone about 20 cm from your mouth, 3 readings. A slight smile, energy one notch up.
 `/` = a short breath, `//` = a real pause (the engine trims it to 0.15 s, so take your time).
 
 ```
-There's an escalator right next to me. / I'm not taking it. //
-Not in the metro. / Not at the exit. / Not at work. //
-Because my desk is on the seventeenth floor. //
-Floor eight, / I feel great. //
-Floor twelve, / less great. //
-Floor fifteen, / I'm asking the same thing you are. / Why? //
-Because I sit at a desk all day, / and this is the only workout I never skip. //
-Would you climb seventeen floors every morning? / Comment stairs if you would.
+I climb seventeen floors every day, / and people think I'm crazy. //
+But I don't do it for fitness. //
+I do it for one thing / the lift never does. //
+Floor eight. // Floor twelve. //
+By fifteen, / every part of me wants that lift. //
+[YOUR LINE: what the lift never does] //
+So, / what's your version of the seventeen floors?
 ```
 
-Delivery marks: "I'm not taking it" slightly smug · "less great" deadpan, breathe out before it · "Why?" a real
-question, then a beat of silence · payoff line slower and warmer · the ask light, like a dare.
+Delivery marks: "crazy" with a half smile · "not for fitness" lower and slower, a secret · "the lift never does" leave
+it hanging · floor numbers getting more out of breath · the payoff calm and certain · the ask warm, a real question.
 
 Save as `reels/reel-1-17-floors/vo/vo.wav` (or `.m4a`); `vo_2`, `vo_3` for the other readings.
 
@@ -81,11 +82,11 @@ Save as `reels/reel-1-17-floors/vo/vo.wav` (or `.m4a`); `vo_2`, `vo_3` for the o
 Building notes: the horizontal clips need a 9:16 window placed on your face (`broll` `x`/`zoom`); `101946` must be
 rotated 180°; the 120 fps clips play at normal speed unless we choose slow motion for the floor-15 moment.
 
-## Posting package (draft)
+## Posting package (draft, finish once the payoff is in)
 
-- **Instagram / TikTok caption:** Why I ignore every escalator. 17 floors, every morning. It's the only workout I never skip. Would you? Comment STAIRS. #fitness #takethestairs #officelife #expatlife #dailyhabits
+- **Instagram / TikTok caption:** I climb 17 floors every day. Not for fitness. [one line: the payoff] What's your version of the 17 floors? #takethestairs #dailyhabits #mindset #expatlife #officelife
 - **YouTube Shorts title:** Why I ignore this escalator (17 floors)
-- **Pinned comment:** Be honest: floor 8 or all 17? 👀
+- **Pinned comment:** What's your 17 floors? The small hard thing you choose every day 👇
 
 ## Built
 (nothing yet: waiting for the confirmations above and the voiceover)
