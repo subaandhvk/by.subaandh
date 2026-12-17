@@ -1,0 +1,6 @@
+{
+  "_help": "Where reel media is stored. README -> Assets in Google Cloud Storage. The key file never goes in this repo. Shares ft.subaandh's GCP project and engine service account; that account needs roles/storage.objectAdmin on gs://by_subaandh (README -> First-time cloud setup).",
+  "project": "subaandh-editor",
+  "bucket": "gs://by_subaandh",
+  "credentials": "~/.config/ft-subaandh/engine-sa.json"
+}

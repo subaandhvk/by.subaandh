@@ -1,0 +1,36 @@
+{
+  "title": "flag_orbit",
+  "description": "Countries: the flags on two or three rings turning in alternate directions, a wireframe globe turning in the middle behind a gold count. The count runs up as the line starts and each flag flies out to its ring as the count passes it. On a highlight word its flags step forward (one country also shows its name); a group dims the others. Flags from template/runtime/flags.js (bundled, no network).",
+  "type": "object",
+  "properties": {
+    "countries": {
+      "type": "array", "minItems": 3, "maxItems": 30, "items": { "type": "string" },
+      "description": "Country names as in template/runtime/flags.js (the Public list in live/status.md)."
+    },
+    "count": { "type": "string", "description": "The figure in the middle (gold), as said; must equal the number of countries." },
+    "label": { "type": "string", "description": "White word under the count, e.g. 'countries'." },
+    "kicker": { "type": "string", "description": "Small taupe line at the top." },
+    "detail": { "type": "string", "description": "Lora italic line under the kicker (the screen's one accent)." },
+    "detail_word": { "type": "string", "description": "Word in the line where the detail shows (default: with the count)." },
+    "count_s": { "type": "number", "minimum": 0.6, "maximum": 4, "description": "Seconds the count takes to run up (default 2)." },
+    "rings": { "type": "array", "minItems": 2, "maxItems": 3, "items": { "type": "integer", "minimum": 3 },
+      "description": "Flags per ring, inner first; must add up to the number of countries (default: split over three rings)." },
+    "highlights": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["word", "countries"],
+        "properties": {
+          "word": { "type": "string", "description": "Spoken word where these flags step forward." },
+          "countries": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "until": { "type": "string", "description": "Spoken word where they step back (default: the next highlight, or 1.6 s)." }
+        }
+      }
+    }
+  },
+  "required": ["countries"],
+  "x-reel": {
+    "audio": "vo",
+    "media": "none",
+    "captions": true
+  }
+}

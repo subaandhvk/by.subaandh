@@ -1,0 +1,25 @@
+<style>
+  .c-bar_allocation .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 45%;
+    background: linear-gradient(180deg, rgba(15, 46, 43,0) 0%, rgba(15, 46, 43,.82) 38%, rgba(15, 46, 43,.94) 100%); }
+  .c-bar_allocation .readout { position: absolute; left: var(--gutter); right: var(--gutter); top: 820px; height: 260px; }
+  .c-bar_allocation .ro { position: absolute; inset: 0; opacity: 0; text-align: left; }
+  .c-bar_allocation .ro .pct { font-size: 168px; line-height: 1; color: var(--white); text-shadow: var(--shadow-soft); }
+  .c-bar_allocation .ro .lbl { margin-top: 10px; font: 600 50px/1.15 var(--font-head); color: var(--cream); text-shadow: var(--shadow-soft); }
+  .c-bar_allocation .total { position: absolute; left: var(--gutter); right: var(--gutter); top: 1318px;
+    font: 600 32px/1 var(--font-head); letter-spacing: .02em; color: var(--beige); }
+  .c-bar_allocation .track { position: absolute; left: var(--gutter); right: var(--gutter); top: 1370px; height: 64px;
+    border-radius: 32px; background: var(--track); overflow: hidden; display: flex; }
+  .c-bar_allocation .slot { position: relative; height: 100%; flex: none; }
+  .c-bar_allocation .slot + .slot { border-left: 4px solid var(--bg); }
+  .c-bar_allocation .fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0%; background: var(--gold); }
+  .c-bar_allocation .ticks { position: absolute; left: var(--gutter); right: var(--gutter); top: 1452px; height: 60px; display: flex; }
+  .c-bar_allocation .tick { flex: none; font: 600 26px/1.15 var(--font-head); color: var(--beige); opacity: 0; padding-left: 6px;
+    white-space: nowrap; overflow: hidden; text-overflow: clip; font-variant-numeric: tabular-nums; }
+</style>
+<div class="c-bar_allocation layer">
+  <div class="shade"></div>
+  <div class="readout" data-slot="readout"></div>
+  <div class="total" data-slot="total_label"></div>
+  <div class="track" data-slot="track"></div>
+  <div class="ticks" data-slot="ticks"></div>
+</div>

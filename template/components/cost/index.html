@@ -1,0 +1,20 @@
+<style>
+  .c-cost .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(15, 46, 43,.15) 0%, rgba(15, 46, 43,.5) 28%, rgba(15, 46, 43,.5) 52%, rgba(15, 46, 43,.1) 66%, rgba(15, 46, 43,.45) 82%, rgba(15, 46, 43,.6) 100%); }
+  .c-cost .wrap { position: absolute; left: var(--gutter); right: var(--gutter); top: 560px; text-align: center; }
+  .c-cost .l { font: 600 64px/1.15 var(--font-head); color: var(--white); text-shadow: var(--shadow-soft); }
+  .c-cost .v { margin-top: 6px; font-size: 220px; line-height: 1; color: var(--gold); text-shadow: var(--shadow-soft); white-space: nowrap; }
+  .c-cost .n { margin-top: 18px; font-size: 54px; line-height: 1.2; text-shadow: var(--shadow-soft); }
+  .c-cost .tot { position: absolute; left: var(--gutter); right: var(--gutter); top: 1380px; text-align: center;
+    font: 700 64px/1.2 var(--font-head); color: var(--cream); text-shadow: var(--shadow-soft); white-space: nowrap; }
+  .c-cost .tot .k { color: var(--beige); font-weight: 600; font-size: 44px; margin-right: 0.35em; }
+</style>
+<div class="c-cost layer">
+  <div class="shade"></div>
+  <div class="wrap">
+    <div class="l" data-slot="label"></div>
+    <div class="v num" data-slot="amount"></div>
+    <div class="n accent" data-slot="note"></div>
+  </div>
+  <div class="tot"><span class="k" data-slot="total_label"></span><span class="num" data-slot="total"></span></div>
+</div>

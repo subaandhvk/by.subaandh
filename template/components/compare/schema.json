@@ -1,0 +1,60 @@
+{
+  "title": "compare",
+  "description": "Title + rows {label, pct, highlight}. Rows animate in one by one from sync_word; bar width = pct of the track. Never rescale or add rows. Optional broll (string or list) plays behind a dark scrim.",
+  "type": "object",
+  "required": [
+    "title",
+    "rows"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "italic_word": {
+      "type": "string",
+      "description": "Word in title set in Lora italic cream."
+    },
+    "caption": {
+      "type": "string",
+      "description": "Optional small caption in taupe (e.g. source)."
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "pct"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pct": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "highlight": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  },
+  "x-reel": {
+    "audio": "vo",
+    "media": "broll_optional",
+    "captions": true,
+    "rules": [
+      {
+        "max_true": "rows.highlight",
+        "max": 1
+      }
+    ]
+  }
+}

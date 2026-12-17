@@ -1,0 +1,10 @@
+<style>
+  .c-stat .shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, rgba(15, 46, 43,.35) 0%, rgba(15, 46, 43,.78) 75%); }
+  .c-stat .wrap { position: absolute; left: var(--gutter); right: var(--gutter); top: 560px; text-align: center; }
+  .c-stat .v { font-size: 210px; line-height: 1; color: var(--gold); text-shadow: var(--shadow-soft); white-space: nowrap; }
+  .c-stat .l { margin-top: 26px; font: 600 50px/1.2 var(--font-head); color: var(--cream); text-shadow: var(--shadow-soft); }
+</style>
+<div class="c-stat layer">
+  <div class="shade"></div>
+  <div class="wrap"><div class="v num" data-slot="value"></div><div class="l" data-slot="label"></div></div>
+</div>

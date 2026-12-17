@@ -1,0 +1,18 @@
+{
+  "title": "bar_chart",
+  "description": "Vertical bars from a CSV (label, value). The current bar (props.current, else the last) is gold.",
+  "type": "object",
+  "required": ["title"],
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "italic_word": { "type": "string" },
+    "current": { "type": "string", "description": "Label of the bar to highlight; defaults to the last row." },
+    "format": { "type": "object", "description": "Number display: prefix (e.g. €), suffix, decimals, locale, compact (100k).", "properties": { "prefix": {"type":"string"}, "suffix": {"type":"string"}, "decimals": {"type":"integer","minimum":0,"maximum":3}, "locale": {"type":"string"}, "compact": {"type":"boolean"} } }
+  },
+  "x-reel": {
+    "audio": "vo",
+    "media": "none",
+    "captions": true,
+    "data": { "required": true, "columns": { "label": "string", "value": "number" }, "min_rows": 2, "max_rows": 12 }
+  }
+}

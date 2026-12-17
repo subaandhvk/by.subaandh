@@ -1,0 +1,96 @@
+{
+  "title": "list",
+  "description": "Talking style: a list that grows over your face in the top third, one item per spoken line. The item being said is white with its value in gold (the one gold); earlier items settle to beige. Past `visible` items the list scrolls up. Use with \"face\": \"under\" in a face-led reel. With \"tile\" on an item, a glass tile with an icon floats in first, the figure counting up on it. With \"pie\", a 0.5 s pie page follows every figure.",
+  "type": "object",
+  "required": [
+    "items"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Small label above the list in taupe, e.g. 'What my money is in'."
+    },
+    "visible": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 6,
+      "description": "Items shown at once before the list scrolls (default 3)."
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "vo_line"
+        ],
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "The figure, exactly as said, e.g. '5%'. Gold while its line is said."
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One line (long labels shrink)."
+          },
+          "vo_line": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sync_word": {
+            "type": "string",
+            "description": "Word in vo_line where the item appears (e.g. the figure). Default: 0.2 s into the line."
+          },
+          "tile": {
+            "type": "string",
+            "description": "A smoked-glass tile with this icon (any name in template/runtime/icons.js) floats in beside your face just before the figure is said, the figure counting up on it, then flies into its row (or, with \"pie\", into the pie)."
+          },
+          "hold": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 3,
+            "description": "Seconds the tile stays up after the figure before it flies into the list (default 0.6; never past the end of the line). Ignored with \"pie\": the tile leaves when the pie page cuts in."
+          }
+        }
+      }
+    },
+    "pie": {
+      "type": [
+        "boolean",
+        "object"
+      ],
+      "description": "The reel's running pie, a smoked-glass disc in the top third over your dimmed face. true: after each sentence with a figure, a pie moment (reel \"pie\": moment_s, gap_s) where the tile glides into the pie and its slice sweeps in gold. From item stay_from on, the pie stays and each slice sweeps in on its figure, until the word \"until\" (no punch-ins meanwhile). Slices across the reel are drawn as shares of their sum.",
+      "properties": {
+        "stay_from": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7,
+          "description": "Index of the first item where the pie stays on screen (default: never)."
+        },
+        "until": {
+          "type": "string",
+          "description": "Word after the last figure where the staying pie floats up and out (default: the end of the beat)."
+        },
+        "line_gap_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1.5,
+          "description": "Room added after each line while the pie stays (default 0.4)."
+        }
+      }
+    },
+    "rows": {
+      "type": "boolean",
+      "description": "false: no list rows or title (e.g. when the running pie shows each figure and name)."
+    }
+  },
+  "x-reel": {
+    "audio": "vo",
+    "media": "none",
+    "captions": true,
+    "segments_from": "items"
+  }
+}

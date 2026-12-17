@@ -1,0 +1,97 @@
+{
+  "name": "ali-talking-head",
+  "made_from": {
+    "files": [
+      "ali_abd_ref1.mp4",
+      "ali_ref2.mp4",
+      "ali_ref3.mp4"
+    ],
+    "duration_s": 242.9,
+    "analysed": "2026-12-03",
+    "combined_from": [
+      "ali-ref1",
+      "ali-ref2",
+      "ali-ref3"
+    ],
+    "videos": "bucket only: references/ali-talking-head/ (never in the repo)"
+  },
+  "measured": {
+    "ali-ref1": {
+      "duration_s": 91.3,
+      "shots": 22,
+      "cuts_per_min": 13.8,
+      "avg_shot_s": 4.15,
+      "speaker_share": 0.93,
+      "zoom_levels": [
+        1.0,
+        1.15,
+        1.25,
+        1.45
+      ],
+      "punch_change_share": 0.58,
+      "speaker_hold_p25_s": 2.0,
+      "cutaways_per_min": 0.7,
+      "cutaway_median_s": 6.5,
+      "words_per_min": 264,
+      "pause_p90_s": 0.16
+    },
+    "ali-ref2": {
+      "duration_s": 69.3,
+      "shots": 10,
+      "cuts_per_min": 7.8,
+      "avg_shot_s": 6.93,
+      "speaker_share": 0.61,
+      "zoom_levels": [
+        1.0,
+        2.0
+      ],
+      "punch_change_share": 0.57,
+      "speaker_hold_p25_s": 1.5,
+      "cutaways_per_min": 0.9,
+      "cutaway_median_s": 27.04,
+      "words_per_min": 280,
+      "pause_p90_s": 0.28
+    },
+    "ali-ref3": {
+      "duration_s": 82.3,
+      "shots": 25,
+      "cuts_per_min": 17.5,
+      "avg_shot_s": 3.29,
+      "speaker_share": 1.0,
+      "zoom_levels": [
+        1.0,
+        1.15,
+        1.3,
+        1.55
+      ],
+      "punch_change_share": 0.71,
+      "speaker_hold_p25_s": 1.0,
+      "cutaways_per_min": 0.0,
+      "cutaway_median_s": null,
+      "words_per_min": 222,
+      "pause_p90_s": 0.2
+    }
+  },
+  "style": {
+    "punch": {
+      "zooms": [
+        1.0,
+        1.15,
+        1.3,
+        1.5
+      ],
+      "hold_min_s": 1.5
+    },
+    "pause_keep": 0.2,
+    "pause_max": 0.4
+  },
+  "for_part2": {
+    "cutaways_per_min": 0.7,
+    "cutaway_median_s": 6.5
+  },
+  "notes": [
+    "punch.zooms: the four face sizes of ali-ref1 [1.0, 1.15, 1.25, 1.45] and ali-ref3 [1.0, 1.15, 1.3, 1.55], level by level, rounded to 0.05. ali-ref2 left out: its second level (2.0) is an outdoor wide shot, not a punch-in.",
+    "hold_min_s, pause_keep, pause_max, cutaways: the middle value of the three references.",
+    "The look (text over the face, captions, overlays) is described in styles/ali-talking-head.md; this file only holds what the long-form style settings can express."
+  ]
+}

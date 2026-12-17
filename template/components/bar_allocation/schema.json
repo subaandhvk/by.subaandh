@@ -1,0 +1,73 @@
+{
+  "title": "bar_allocation",
+  "description": "Allocation bar: one slice per spoken line. Each slice has its own vo_line / broll / sync_word and fills in on its sync word.",
+  "type": "object",
+  "required": [
+    "slices"
+  ],
+  "properties": {
+    "total_label": {
+      "type": "string",
+      "description": "Small label above the bar, e.g. 'Every \u20ac1,000 I invest'."
+    },
+    "slices": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "pct",
+          "vo_line"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pct": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "vo_line": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sync_word": {
+            "type": "string"
+          },
+          "broll": {
+            "type": [
+              "string",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "broll_note": {
+            "type": "string"
+          },
+          "blur": {
+            "type": "boolean",
+            "description": "Blur this slice's b-roll (overrides the beat's blur)."
+          }
+        }
+      }
+    }
+  },
+  "x-reel": {
+    "audio": "vo",
+    "media": "broll",
+    "captions": true,
+    "segments_from": "slices",
+    "rules": [
+      {
+        "sum": "slices.pct",
+        "equals": 100
+      }
+    ]
+  }
+}

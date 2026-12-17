@@ -1,0 +1,163 @@
+{
+  "title": "line_chart",
+  "description": "Gold line drawn from a CSV (date, value), end-value counter (or none: \"show_value\": false), optional milestone marker.",
+  "type": "object",
+  "required": [
+    "title"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "italic_word": {
+      "type": "string"
+    },
+    "value_label": {
+      "type": "string",
+      "description": "Small label under the end value, e.g. 'portfolio value'."
+    },
+    "format": {
+      "type": "object",
+      "description": "Number display: prefix (e.g. €), suffix, decimals, locale, compact (100k).",
+      "properties": {
+        "prefix": {
+          "type": "string"
+        },
+        "suffix": {
+          "type": "string"
+        },
+        "decimals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "locale": {
+          "type": "string"
+        },
+        "compact": {
+          "type": "boolean"
+        }
+      }
+    },
+    "milestone": {
+      "type": "object",
+      "required": [
+        "value",
+        "label"
+      ],
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "label": {
+          "type": "string"
+        }
+      }
+    },
+    "show_value": {
+      "type": "boolean",
+      "description": "false: no end value or counter, only the line (and the milestone). Default true."
+    },
+    "draw_s": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 6,
+      "description": "Seconds the line takes to draw (default 1.6). As the reel's first beat the title and milestone show on frame 0 and the line draws from frame 0."
+    },
+    "note": {
+      "type": "string",
+      "description": "Small print under the chart (taupe), e.g. how the data was made."
+    },
+    "drawn": {
+      "type": "boolean",
+      "description": "The line is whole from the beat's first frame (no draw). Always so with \"focus\"."
+    },
+    "focus": {
+      "type": "object",
+      "required": [
+        "at"
+      ],
+      "description": "The camera starts close on one month (the segment into it), e.g. a dip, and stays there until \"pull_word\" (or the whole beat). Lines keep their width; the date labels show once the whole chart is in view.",
+      "properties": {
+        "at": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A date of the CSV, e.g. \"Nov 2026\"."
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 1.5,
+          "maximum": 20,
+          "description": "How close, as a share of the whole line's width (default 5; 14 shows about 4 of 62 months)."
+        }
+      }
+    },
+    "pull_word": {
+      "type": "string",
+      "description": "Word in vo_line where the camera pulls back from \"focus\" to the whole chart (over pull_s)."
+    },
+    "pull_s": {
+      "type": "number",
+      "minimum": 0.6,
+      "maximum": 3,
+      "description": "Seconds the pull back takes (default 1.6)."
+    },
+    "title_word": {
+      "type": "string",
+      "description": "Word in vo_line where the title appears (default: with the beat; on frame 0 as the opener)."
+    },
+    "tag": {
+      "type": "string",
+      "description": "A small chip under the chart (taupe outline), e.g. \"the full chart ↓\"; leaves when the camera pulls back."
+    },
+    "down_count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12,
+      "description": "How many months the line falls in: checked against the CSV, and must be said in vo_line. Each falling segment and its dot light up in the loss colour, one after another from \"down_word\" (a tick on each)."
+    },
+    "down_word": {
+      "type": "string",
+      "description": "Word in vo_line where the falling months light up (needs down_count)."
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "full",
+        "card"
+      ],
+      "description": "full (default): the chart fills the screen on the dark background. card: the chart in a card in the top third, over your face (\"face\": \"under\"), title above it; for a face opener (the brand wants the face on frame 0)."
+    },
+    "card_top": {
+      "type": "number",
+      "minimum": 300,
+      "maximum": 900,
+      "description": "With layout card: the card's top edge in px (default 420); keep it under the title."
+    },
+    "card_height": {
+      "type": "number",
+      "minimum": 200,
+      "maximum": 600,
+      "description": "With layout card: the card's height in px (default 470); shorter when the face sits higher (Short-11: 300)."
+    }
+  },
+  "x-reel": {
+    "audio": "vo",
+    "media": "none",
+    "captions": true,
+    "data": {
+      "required": true,
+      "columns": {
+        "date": "string",
+        "value": "number"
+      },
+      "min_rows": 2
+    },
+    "word_props": [
+      "pull_word",
+      "title_word",
+      "down_word"
+    ]
+  }
+}

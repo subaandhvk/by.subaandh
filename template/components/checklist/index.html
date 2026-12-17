@@ -1,0 +1,42 @@
+<style>
+  .c-checklist { background: var(--bg); }
+  .c-checklist .title { position: absolute; top: 300px; left: var(--gutter); right: var(--gutter); font-size: 70px; color: var(--white); }
+  .c-checklist .list { position: absolute; left: var(--gutter); right: var(--gutter); top: 540px; display: flex; flex-direction: column; gap: 30px; }
+  .c-checklist .item { display: flex; align-items: center; gap: 28px; opacity: 0; }
+  .c-checklist .ic { flex: none; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; border: 4px solid var(--beige); }
+  .c-checklist .ic svg { width: 40px; height: 40px; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .c-checklist .tx { font: 600 46px/1.15 var(--font-head); color: var(--beige); }
+  .c-checklist .item.no .ic { border-color: var(--taupe); }
+  .c-checklist .card { display: none; }
+
+  /* "card": a smoked-glass ledger in the top third, numbered slots filling as the lines are said. */
+  .c-checklist.is-card .title, .c-checklist.is-card .list { display: none; }
+  .c-checklist.is-card.over-face { background: none; }
+  .c-checklist.is-card .card { display: block; position: absolute; left: 56px; right: 56px; top: calc(var(--safe-top) + 18px);
+    padding: 28px 40px 30px; border-radius: 34px; background: color-mix(in srgb, var(--bg) 72%, transparent);
+    -webkit-backdrop-filter: blur(20px) saturate(1.05); backdrop-filter: blur(20px) saturate(1.05);
+    border: 1.5px solid color-mix(in srgb, var(--cream) 30%, transparent);
+    box-shadow: 0 26px 60px rgba(15, 46, 43, .5), inset 0 1px 0 color-mix(in srgb, var(--white) 14%, transparent); }
+  .c-checklist .card .head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; margin-bottom: 22px;
+    border-bottom: 2px solid color-mix(in srgb, var(--taupe) 45%, transparent); }
+  .c-checklist .card .lab { font: 600 28px/1 var(--font-head); letter-spacing: .12em; text-transform: uppercase; color: var(--taupe); }
+  .c-checklist .card .cnt { position: relative; height: 34px; font: 600 32px/34px var(--font-head); color: var(--cream); font-variant-numeric: tabular-nums; min-width: 100px; text-align: right; }
+  .c-checklist .card .cnt span { position: absolute; right: 0; top: 0; opacity: 0; white-space: nowrap; }
+  .c-checklist .card .rows { display: flex; flex-direction: column; gap: 18px; }
+  .c-checklist .card .row { position: relative; display: grid; grid-template-columns: 78px 1fr 60px; align-items: start; min-height: 96px; }
+  .c-checklist .card .no { font: 600 32px/1 var(--font-head); color: var(--taupe); opacity: .55; padding-top: 12px; font-variant-numeric: tabular-nums; }
+  .c-checklist .card .body { position: relative; }
+  .c-checklist .card .rule { position: absolute; left: 0; right: 0; top: 42px; border-top: 2px dotted color-mix(in srgb, var(--taupe) 45%, transparent); }
+  .c-checklist .card .ph { position: absolute; left: 0; top: 10px; font: 500 30px/1.1 var(--font-head); color: var(--taupe); opacity: .8; }
+  .c-checklist .card .t { font: 700 48px/1.1 var(--font-head); color: var(--beige); opacity: 0; }
+  .c-checklist .card .n { margin-top: 6px; font: 500 30px/1.2 var(--font-head); color: var(--taupe); opacity: 0; }
+  .c-checklist .card .mk { width: 50px; height: 50px; margin-top: 4px; justify-self: end; position: relative; opacity: 0; }
+  .c-checklist .card .mk svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+  .c-checklist .card .foot { position: absolute; left: 0; right: 0; top: calc(100% + 60px); text-align: center;
+    font: 600 54px/1.2 var(--font-head); color: var(--white); text-shadow: var(--shadow-soft); opacity: 0; }
+</style>
+<div class="c-checklist layer">
+  <h2 class="title h-bold" data-slot="title"></h2>
+  <div class="list" data-slot="list"></div>
+  <div class="card" data-slot="card"><div class="head"><div class="lab"></div><div class="cnt"></div></div><div class="rows"></div><div class="foot" data-slot="footer"></div></div>
+</div>

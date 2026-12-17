@@ -1,0 +1,20 @@
+<style>
+  .c-workout .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 45%;
+    background: linear-gradient(180deg, rgba(15, 46, 43,0) 0%, rgba(15, 46, 43,.82) 38%, rgba(15, 46, 43,.94) 100%); }
+  .c-workout .kicker { position: absolute; top: 232px; left: var(--gutter); right: var(--gutter); font: 600 28px/1 var(--font-head);
+    letter-spacing: .08em; text-transform: uppercase; color: var(--taupe); text-shadow: var(--shadow-soft); }
+  .c-workout .stack { position: absolute; left: var(--gutter); right: var(--gutter); bottom: 452px; height: 180px; }
+  .c-workout .ex { position: absolute; inset: 0; opacity: 0; }
+  .c-workout .ex .name { font-size: 64px; color: var(--white); text-shadow: var(--shadow-soft); white-space: nowrap; }
+  .c-workout .ex .rx { margin-top: 6px; display: flex; align-items: baseline; gap: 28px; white-space: nowrap; }
+  .c-workout .ex .sr { font-size: 96px; line-height: 1; color: var(--gold); text-shadow: var(--shadow-soft); }
+  .c-workout .ex .ld { font: 600 50px/1 var(--font-head); color: var(--cream); text-shadow: var(--shadow-soft); }
+  .c-workout .dots { position: absolute; left: var(--gutter); bottom: 400px; display: flex; gap: 14px; }
+  .c-workout .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--track); }
+</style>
+<div class="c-workout layer">
+  <div class="shade"></div>
+  <div class="kicker" data-slot="title"></div>
+  <div class="stack" data-slot="exercises"></div>
+  <div class="dots" data-slot="dots"></div>
+</div>

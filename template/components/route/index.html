@@ -1,0 +1,17 @@
+<style>
+  .c-route { background: var(--bg); }
+  .c-route .title { position: absolute; top: 300px; left: var(--gutter); right: var(--gutter); font-size: 70px; color: var(--white); }
+  .c-route .list { position: absolute; left: var(--gutter); right: var(--gutter); top: 540px; display: flex; flex-direction: column; gap: 30px; }
+  .c-route .stop { position: relative; display: flex; align-items: center; gap: 28px; height: 76px; opacity: 0; }
+  .c-route .node { position: relative; flex: none; width: 76px; height: 76px; display: grid; place-items: center; }
+  .c-route .dot { position: relative; z-index: 1; width: 32px; height: 32px; border-radius: 50%; border: 4px solid var(--beige); background: var(--bg); }
+  /* Link from this stop's dot to the next one (76 px row + 30 px gap); grows when the next stop appears. */
+  .c-route .link { position: absolute; left: 36px; top: 38px; width: 4px; height: 106px; background: var(--beige); opacity: .6;
+    transform-origin: 50% 0; transform: scaleY(0); }
+  .c-route .name { font: 600 46px/1.15 var(--font-head); color: var(--beige); white-space: nowrap; }
+  .c-route .note { margin-left: auto; font: 400 34px/1.15 var(--font-head); color: var(--taupe); white-space: nowrap; }
+</style>
+<div class="c-route layer">
+  <h2 class="title h-bold" data-slot="title"></h2>
+  <div class="list" data-slot="stops"></div>
+</div>

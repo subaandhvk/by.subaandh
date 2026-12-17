@@ -1,0 +1,22 @@
+{
+  "title": "route",
+  "description": "Travel: the stops of a trip in order, joined by a line. Each stop appears on its own sync word; the newest stop is the gold focus, earlier ones settle to beige.",
+  "type": "object",
+  "required": ["stops"],
+  "properties": {
+    "title": { "type": "string" },
+    "italic_word": { "type": "string", "description": "Word in title set in Lora italic cream." },
+    "stops": {
+      "type": "array", "minItems": 2, "maxItems": 5,
+      "items": {
+        "type": "object", "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "note": { "type": "string", "description": "Optional right-aligned taupe text, e.g. '3 nights'. Shown exactly as written." },
+          "sync_word": { "type": "string", "description": "Word in the beat's vo_line where this stop appears." }
+        }
+      }
+    }
+  },
+  "x-reel": { "audio": "vo", "media": "none", "captions": true, "item_sync": "stops" }
+}

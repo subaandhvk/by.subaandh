@@ -1,0 +1,41 @@
+{
+  "lifestyle": {
+    "label": "Lifestyle",
+    "money": "currency",
+    "face_setup": [
+      "Phone at eye level (tripod, lens level with your eyes)",
+      "Frame: face centre about 45 % from the top, so the top third is free for the headline",
+      "Camera: 4K · 30 fps · **HDR OFF**",
+      "Window light in front of you (no back light, no overhead only)",
+      "A real place behind you (desk, kitchen, street), kept tidy",
+      "Look at the lens, not the screen",
+      "Energy up one notch: smile before the first word"
+    ]
+  },
+  "fitness": {
+    "label": "Fitness",
+    "money": "currency",
+    "face_setup": [
+      "Phone at eye level, or chest height on a gym bench, held steady",
+      "Frame: face centre about 45 % from the top",
+      "Camera: 4K · 30 fps · **HDR OFF**",
+      "Gym light is overhead: face the brightest wall or a window",
+      "Record the talking take before the set (breath steady), b-roll of the set on the back camera",
+      "Look at the lens, not the screen",
+      "Smile before the first word"
+    ]
+  },
+  "thoughts": {
+    "label": "Random thoughts",
+    "money": "currency",
+    "face_setup": [
+      "Phone at eye level (tripod, lens level with your eyes)",
+      "Frame: face centre about 45 % from the top",
+      "Camera: 4K · 30 fps · **HDR OFF**",
+      "Window light in front of you",
+      "Plain or quiet background: the idea is the picture",
+      "Look at the lens, not the screen",
+      "Say the first line like you're mid-conversation, no intro"
+    ]
+  }
+}

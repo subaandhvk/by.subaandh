@@ -1,0 +1,24 @@
+<style>
+  .c-sheet { background: var(--bg); }
+  .c-sheet .title { position: absolute; top: 300px; left: var(--gutter); right: var(--gutter); text-align: center; font-size: 80px; color: var(--white); opacity: 0; }
+  /* The ledger: a smoked-glass sheet, a label column and one column per year. Ticks only, never amounts. */
+  .c-sheet .card { position: absolute; left: var(--gutter); right: var(--gutter); top: 520px; height: 456px; border-radius: 28px; overflow: hidden;
+    background: color-mix(in srgb, var(--cream) 5%, transparent); border: 1.5px solid color-mix(in srgb, var(--cream) 15%, transparent);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .45); }
+  .c-sheet .band { position: absolute; top: 0; bottom: 0; width: 104px; left: 300px; background: color-mix(in srgb, var(--cream) 8%, transparent); opacity: 0; }
+  .c-sheet .hline, .c-sheet .vline { position: absolute; background: color-mix(in srgb, var(--cream) 13%, transparent); }
+  .c-sheet .hline { left: 0; right: 0; height: 1.5px; transform-origin: 0 50%; }
+  .c-sheet .vline { top: 0; bottom: 0; width: 1.5px; transform-origin: 50% 0; }
+  .c-sheet .yr { position: absolute; top: 0; height: 90px; width: 104px; display: grid; place-items: center;
+    font: 600 30px/1 var(--font-head); color: var(--taupe); }
+  .c-sheet .lab { position: absolute; left: 36px; width: 260px; height: 122px; display: flex; align-items: center;
+    font: 600 38px/1 var(--font-head); color: var(--beige); opacity: 0; }
+  .c-sheet .cell { position: absolute; width: 104px; height: 122px; display: grid; place-items: center; }
+  .c-sheet .cell svg { width: 46px; height: 46px; fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  .c-sheet .kicker { position: absolute; top: 1020px; left: var(--gutter); right: var(--gutter); text-align: center; font-size: 64px; opacity: 0; }
+</style>
+<div class="c-sheet layer">
+  <h2 class="title h-bold" data-slot="title"></h2>
+  <div class="card" data-slot="card"><div class="band"></div></div>
+  <div class="kicker accent" data-slot="kicker"></div>
+</div>

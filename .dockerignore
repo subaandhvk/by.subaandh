@@ -1,0 +1,9 @@
+# Allow-list: only what the engine image needs. Reels, live/ (private figures), media, builds and keys stay out.
+*
+!package.json
+!package-lock.json
+!requirements.txt
+!template/
+!reels/_templates/
+**/__pycache__
+**/.DS_Store

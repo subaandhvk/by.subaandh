@@ -1,0 +1,17 @@
+<style>
+  .c-end_card { background: var(--bg); }
+  .c-end_card .wrap { position: absolute; left: var(--gutter); right: var(--gutter); top: 700px; text-align: center; }
+  .c-end_card .t { font-size: 84px; color: var(--white); }
+  .c-end_card .tag { margin-top: 34px; font: 600 34px/1.2 var(--font-head); color: var(--beige); }
+  .c-end_card .sp { position: absolute; left: var(--gutter); right: var(--gutter); bottom: 400px; text-align: center;
+    font: 400 28px/1.3 var(--font-head); color: var(--taupe); }
+  /* "loop_end": the hook's first frame, faded in over the last half second. */
+  .c-end_card .loop { position: absolute; inset: 0; opacity: 0; }
+  .c-end_card .loop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .c-end_card .loop > .layer { position: absolute; inset: 0; }
+</style>
+<div class="c-end_card layer">
+  <div class="wrap"><h2 class="t h-bold" data-slot="text"></h2><div class="tag" data-slot="tag"></div></div>
+  <div class="sp" data-slot="small_print"></div>
+  <div class="loop"></div>
+</div>

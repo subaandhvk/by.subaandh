@@ -1,0 +1,25 @@
+{
+  "title": "places",
+  "description": "Travel: one place per spoken line. Each place has its own vo_line / broll / sync_word; its name is stamped over that line's b-roll next to a gold pin. Leave sync_word out to switch the name with the cut.",
+  "type": "object",
+  "required": ["places"],
+  "properties": {
+    "kicker": { "type": "string", "description": "Small top-left label in taupe, e.g. 'Lisbon · day 2'." },
+    "places": {
+      "type": "array", "minItems": 1, "maxItems": 6,
+      "items": {
+        "type": "object", "required": ["name", "vo_line"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "description": "White Poppins bold, one line (long names shrink)." },
+          "detail": { "type": "string", "description": "Optional cream line under the name, e.g. 'Alfama · sunrise'." },
+          "vo_line": { "type": "string", "minLength": 1 },
+          "sync_word": { "type": "string", "description": "Word in vo_line where the name appears. Default: 0.2 s after the cut." },
+          "broll": { "type": ["string", "array"], "items": { "type": "string" } },
+          "broll_note": { "type": "string" },
+          "blur": { "type": "boolean", "description": "Blur this place's b-roll (overrides the beat's blur)." }
+        }
+      }
+    }
+  },
+  "x-reel": { "audio": "vo", "media": "broll", "captions": true, "segments_from": "places" }
+}

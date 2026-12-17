@@ -1,0 +1,14 @@
+{
+  "title": "face_circle",
+  "description": "Dark background, face take in a 420 px circle with a 4 px gold ring; the spoken line is the caption below.",
+  "type": "object",
+  "properties": {
+    "label": { "type": "string", "description": "Optional small Lora-italic cream line above the circle (the one accent)." }
+  },
+  "x-reel": {
+    "audio": "take",
+    "media": "take_circle",
+    "captions": true,
+    "transition_in": "circle"
+  }
+}

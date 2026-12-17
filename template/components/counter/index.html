@@ -1,0 +1,10 @@
+<style>
+  .c-counter { background: rgba(15, 46, 43,.62); }
+  .c-counter.solid { background: var(--bg); }
+  .c-counter .wrap { position: absolute; left: var(--gutter); right: var(--gutter); top: 600px; text-align: center; }
+  .c-counter .n { font-size: 190px; line-height: 1; color: var(--gold); text-shadow: var(--shadow-soft); white-space: nowrap; }
+  .c-counter .l { margin-top: 26px; font: 600 50px/1.2 var(--font-head); color: var(--cream); text-shadow: var(--shadow-soft); opacity: 0; }
+</style>
+<div class="c-counter layer">
+  <div class="wrap"><div class="n num" data-slot="n"></div><div class="l" data-slot="label"></div></div>
+</div>

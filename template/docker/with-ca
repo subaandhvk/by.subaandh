@@ -1,0 +1,15 @@
+#!/bin/sh
+# with-ca <command> …  — run one build step trusting an extra CA as well as the system ones.
+# The CA comes from the BuildKit secret "extra_ca" (only on networks that intercept TLS; see `npm run image`).
+# Nothing is written into the image: the combined bundle is deleted when the command ends.
+if [ -s /run/secrets/extra_ca ]; then
+  bundle=$(mktemp)
+  cat /etc/ssl/certs/ca-certificates.crt /run/secrets/extra_ca > "$bundle"
+  export SSL_CERT_FILE="$bundle" REQUESTS_CA_BUNDLE="$bundle" CURL_CA_BUNDLE="$bundle" PIP_CERT="$bundle" \
+         NODE_EXTRA_CA_CERTS=/run/secrets/extra_ca
+  status=0
+  "$@" || status=$?
+  rm -f "$bundle"
+  exit $status
+fi
+exec "$@"

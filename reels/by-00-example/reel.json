@@ -1,0 +1,49 @@
+{
+  "id": "by-00-example",
+  "title": "EXAMPLE, not a real post: the shape of a viral-short reel",
+  "style": "viral-short",
+  "category": "thoughts",
+  "face_take": "self",
+  "beats": [
+    {
+      "type": "face_hook",
+      "take": "self",
+      "vo_line": "For thirty days I didn't touch my phone before ten in the morning.",
+      "props": {
+        "first_frame_text": "No phone before 10 am.",
+        "hook_gold_word": "10",
+        "reveal_s": 1.2
+      }
+    },
+    {
+      "type": "text",
+      "face": "under",
+      "vo_line": "The first week was honestly awful. I kept reaching for it.",
+      "props": { "text": "Week 1 was awful.", "build": true, "position": "top", "shade": "top" }
+    },
+    {
+      "type": "checklist",
+      "face": "under",
+      "vo_line": "Then three things changed. I slept better, I trained earlier, and I actually finished books.",
+      "props": {
+        "card": true,
+        "title": "What changed",
+        "items": [
+          { "text": "Better sleep", "sync_word": "slept", "ok": true },
+          { "text": "Earlier workouts", "sync_word": "trained", "ok": true },
+          { "text": "Finished books", "sync_word": "finished", "ok": true }
+        ]
+      }
+    },
+    {
+      "type": "split",
+      "take": "self",
+      "vo_line": "Could you do one week? Comment ten if you're in.",
+      "props": { "text": "Could you do one week?", "gold_word": "one" }
+    },
+    {
+      "type": "end_card",
+      "props": { "text": "Comment 10", "gold_word": "10" }
+    }
+  ]
+}

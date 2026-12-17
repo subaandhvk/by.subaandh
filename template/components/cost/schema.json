@@ -1,0 +1,23 @@
+{
+  "title": "cost",
+  "description": "One cost line popping up over b-roll: label, amount (gold), an optional italic note, and an optional running total counting up in cream at the bottom. Amounts are written exactly as they should appear.",
+  "type": "object",
+  "required": ["label", "amount"],
+  "properties": {
+    "label": { "type": "string", "minLength": 1, "description": "What it was, e.g. 'Rental'." },
+    "amount": { "type": "string", "minLength": 1, "description": "Display string, e.g. '€150'. Must come from your records." },
+    "note": { "type": "string", "description": "Small line under the amount in Lora italic cream, e.g. 'lift pass included'." },
+    "total": {
+      "type": "object",
+      "description": "Running total so far, counting up from → to (both from reel.json, e.g. the previous total and this one).",
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "type": "number", "minimum": 0 },
+        "to": { "type": "number", "minimum": 0 },
+        "label": { "type": "string", "description": "Word before the total. Default 'Total'." },
+        "format": { "type": "object", "description": "Number display: prefix (e.g. €), suffix, decimals, locale.", "properties": { "prefix": {"type":"string"}, "suffix": {"type":"string"}, "decimals": {"type":"integer","minimum":0,"maximum":3}, "locale": {"type":"string"} } }
+      }
+    }
+  },
+  "x-reel": { "audio": "vo", "media": "broll", "captions": true }
+}

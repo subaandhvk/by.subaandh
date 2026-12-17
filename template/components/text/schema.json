@@ -1,0 +1,145 @@
+{
+  "title": "text",
+  "description": "One centred line over b-roll (a line break in text starts a second line). Leave text out for a clean shot with no text, e.g. a cold open.",
+  "type": "object",
+  "required": [],
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "The line. \\n starts a new line. Leave out for a shot with no text."
+    },
+    "italic_word": {
+      "type": "string",
+      "description": "Word in text set in Lora italic cream."
+    },
+    "gold_word": {
+      "type": "string",
+      "description": "Word in text set in gold (use instead of italic_word, not both on one word)."
+    },
+    "small": {
+      "type": "boolean",
+      "description": "Smaller type (56 px instead of 80 px), for a follow-up line under a big one."
+    },
+    "position": {
+      "type": "string",
+      "enum": [
+        "center",
+        "lower",
+        "top"
+      ],
+      "description": "center (default): above the middle of the frame. lower: on the lower third, e.g. under your face in a face-led line with \"face\": \"under\". top: under the top safe zone, above your head."
+    },
+    "build": {
+      "type": "boolean",
+      "description": "The text builds with the voice: each word appears when it is said (a word that is not said appears with the next one that is)."
+    },
+    "shade": {
+      "type": "string",
+      "enum": [
+        "full",
+        "soft",
+        "top",
+        "none"
+      ],
+      "description": "Darkening behind the text: full (default, the whole frame at 50 %), soft (a light band behind the text, the footage stays bright), top (the top third, for position top), none."
+    },
+    "marks": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "description": "Graphics that land on spoken words, in order (template/runtime/marks.js). Each starts on its word and stays until its \"until\" word (or its pie moment, or the tile it glides into, or the end of the line).",
+      "items": {
+        "type": "object",
+        "required": [
+          "word"
+        ],
+        "properties": {
+          "word": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Word in vo_line where it lands."
+          },
+          "until": {
+            "type": "string",
+            "description": "Word where it leaves (fades out). Default: the end of the hook, or its pie page."
+          },
+          "tile": {
+            "type": "string",
+            "description": "A smoked-glass tile with this icon (any name in template/runtime/icons.js)."
+          },
+          "side": {
+            "type": "string",
+            "enum": [
+              "left",
+              "right"
+            ],
+            "description": "Tile beside the face at eye height: left or right (default alternating)."
+          },
+          "label": {
+            "type": "string",
+            "description": "Short cream label on the tile (no figures that are not in the line)."
+          },
+          "label_word": {
+            "type": "string",
+            "description": "Word where the label appears (default: with the tile)."
+          },
+          "spin": {
+            "type": "boolean",
+            "description": "The icon turns once on its vertical axis as the tile lands (coins)."
+          },
+          "track": {
+            "type": "string",
+            "description": "Corner brackets lock onto the face like a vision model, one scan line passes, and this short tag shows under them (e.g. \"AI engineer · Paris\"). Use instead of tile."
+          },
+          "pie": {
+            "type": "object",
+            "required": [
+              "value",
+              "label"
+            ],
+            "description": "Add a slice to the reel's running pie: a 0.5 s pie page after the \"after\" word, the tile flying into it.",
+            "properties": {
+              "value": {
+                "type": "string",
+                "description": "The figure exactly as said, e.g. \"3%\"."
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "after": {
+                "type": "string",
+                "description": "Word after which the page cuts in (default: the mark's word)."
+              }
+            }
+          },
+          "at": {
+            "type": "string",
+            "enum": [
+              "top"
+            ],
+            "description": "\"top\": the tile sits centred in the top third instead of beside the face."
+          },
+          "count": {
+            "type": "string",
+            "description": "A figure on the tile that counts up on its word, exactly as said in the line (e.g. \"21\")."
+          },
+          "into": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Index of a later tile mark: this tile glides into it when that one lands (several tiles becoming one)."
+          },
+          "strike": {
+            "type": "string",
+            "description": "Words of the headline (first_frame_text or text) that a cream line strikes through when the word is said. Use instead of tile/track."
+          }
+        }
+      }
+    }
+  },
+  "x-reel": {
+    "audio": "vo",
+    "media": "broll",
+    "captions": true
+  }
+}

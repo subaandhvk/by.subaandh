@@ -1,0 +1,42 @@
+{
+  "_comment": "Claude Code skills this repo uses, pinned. Installed by `npm run skills -- install`. project = .claude/skills/<name> (gitignored), user = ~/.claude/skills/<name> (the skill's scripts expect that path). local = this repo's own skill, copied from that folder (its version is a hash of the folder).",
+  "skills": [
+    {
+      "name": "viral-short",
+      "local": "template/skills/viral-short",
+      "target": "project",
+      "invoke": "auto",
+      "why": "The owner's short-form reel style for @by.subaandh (viral-short, Ali Abdaal-style talking head): hook, script, takes, reel.json, checks, render, posting package."
+    },
+    {
+      "name": "hyperframes",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "commit": "28d16a3e4de42d3235efeeebf4681d9710773b7e",
+      "version": "v0.9.94 (the version in package.json)",
+      "path": "skills/hyperframes",
+      "target": "project",
+      "invoke": "auto",
+      "why": "The renderer's own rules: motion, eases, captions, lint, render contract. Read for component and motion work."
+    },
+    {
+      "name": "hyperframes-cli",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "commit": "28d16a3e4de42d3235efeeebf4681d9710773b7e",
+      "version": "v0.9.94",
+      "path": "skills/hyperframes-cli",
+      "target": "project",
+      "invoke": "auto",
+      "why": "lint, preview, render flags and failure recovery for the pinned CLI."
+    },
+    {
+      "name": "hyperframes-registry",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "commit": "28d16a3e4de42d3235efeeebf4681d9710773b7e",
+      "version": "v0.9.94",
+      "path": "skills/hyperframes-registry",
+      "target": "project",
+      "invoke": "auto",
+      "why": "About 450 ready-made blocks (captions, transitions, kinetic type) to adapt into components/ instead of hand-building."
+    }
+  ]
+}

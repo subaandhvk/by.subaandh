@@ -1,0 +1,22 @@
+<style>
+  .c-list .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 88%, transparent) 0%, color-mix(in srgb, var(--bg) 74%, transparent) 24%, transparent 40%); }
+  .c-list .title { position: absolute; top: calc(var(--safe-top) + 12px); left: var(--gutter); right: var(--gutter); text-align: center;
+    font: 600 30px/1 var(--font-head); letter-spacing: .08em; text-transform: uppercase; color: var(--taupe); }
+  .c-list .win { position: absolute; left: var(--gutter); right: var(--gutter); top: calc(var(--safe-top) + 64px); overflow: hidden;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, black 22px); mask-image: linear-gradient(180deg, transparent 0, black 22px); }
+  .c-list .track { position: relative; }
+  .c-list .item { display: flex; align-items: baseline; justify-content: center; gap: 26px; height: var(--row); opacity: 0;
+    text-shadow: var(--shadow-soft); white-space: nowrap; }
+  .c-list .val { font: 700 64px/1 var(--font-head); color: var(--white); min-width: 3.2em; text-align: right; }
+  .c-list .lab { font: 600 56px/1 var(--font-head); color: var(--white); min-width: 7.6em; text-align: left; }
+
+  /* Floating tiles use the shared .gtile style (compose.mjs). */
+</style>
+<div class="c-list layer">
+  <div class="shade"></div>
+  <div class="pdim"></div>
+  <div class="title" data-slot="title"></div>
+  <div class="win"><div class="track" data-slot="items"></div></div>
+  <div class="tiles" data-slot="tiles"></div>
+</div>

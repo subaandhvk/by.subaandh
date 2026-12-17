@@ -1,0 +1,33 @@
+{
+  "name": "by-reels",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Short-form viral talking-head reels (9:16) for @by.subaandh on HyperFrames",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "checklist": "node template/scripts/checklist.mjs",
+    "placeholders": "node template/scripts/placeholders.mjs",
+    "build": "node template/scripts/build.mjs",
+    "render": "node template/scripts/render.mjs",
+    "all": "node template/scripts/all.mjs",
+    "stills": "node template/scripts/stills.mjs",
+    "preview": "node template/scripts/preview.mjs",
+    "pack": "node template/scripts/pack.mjs",
+    "numbers": "node template/scripts/numbers.mjs",
+    "graphics": ".venv/bin/python template/scripts/reel_graphics.py",
+    "assets": "node template/scripts/assets.mjs",
+    "image": "node template/scripts/image.mjs",
+    "vm": "node template/scripts/vm.mjs",
+    "skills": "node template/scripts/skills.mjs",
+    "test": "node --test template/scripts/lib/*.test.mjs && node template/scripts/numbers.mjs --test && node template/scripts/assets.mjs --test",
+    "test:numbers": "node template/scripts/numbers.mjs --test",
+    "test:assets": "node template/scripts/assets.mjs --test",
+    "test:pacing": "node --test template/scripts/lib/*.test.mjs"
+  },
+  "devDependencies": {
+    "hyperframes": "0.9.94"
+  }
+}

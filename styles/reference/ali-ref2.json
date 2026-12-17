@@ -1,0 +1,41 @@
+{
+  "name": "ali-ref2",
+  "made_from": {
+    "file": "ali_ref2.mp4",
+    "duration_s": 69.3,
+    "analysed": "2026-12-03"
+  },
+  "measured": {
+    "duration_s": 69.3,
+    "shots": 10,
+    "cuts_per_min": 7.8,
+    "avg_shot_s": 6.93,
+    "speaker_share": 0.61,
+    "zoom_levels": [
+      1.0,
+      2.0
+    ],
+    "punch_change_share": 0.57,
+    "speaker_hold_p25_s": 1.5,
+    "cutaways_per_min": 0.9,
+    "cutaway_median_s": 27.04,
+    "words_per_min": 280,
+    "pause_p90_s": 0.28
+  },
+  "style": {
+    "punch": {
+      "zooms": [
+        1.0,
+        2.0
+      ],
+      "hold_min_s": 1.5
+    },
+    "pause_keep": 0.3,
+    "pause_max": 0.6
+  },
+  "for_part2": {
+    "cutaways_per_min": 0.9,
+    "cutaway_median_s": 27.04
+  },
+  "notes": []
+}

@@ -1,0 +1,21 @@
+# Same exclusions as `npm run pack`, except live/ (tracked here, left out of the zip)
+# no trailing slash: on the editing VM these are symlinks into the image
+node_modules
+.venv
+.hyperframes/
+reels/*/build/
+reels/*/takes/
+reels/*/vo/
+reels/*/broll/
+episodes/*/camera/
+episodes/*/broll/
+episodes/*/build/
+# Claude Code skills are installed from template/skills/skills.json (npm run skills -- install)
+.claude/skills/
+.DS_Store
+__pycache__/
+# Google service-account keys never go in the repo (the default location is ~/.config/ft-subaandh/)
+*-sa.json
+*service-account*.json
+reels/zz-test-*/
+*.swp

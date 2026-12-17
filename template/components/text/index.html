@@ -1,0 +1,18 @@
+<style>
+  .c-text .shade { position: absolute; inset: 0; background: rgba(15, 46, 43,.5); }
+  .c-text .shade.soft { background: linear-gradient(180deg, rgba(15, 46, 43,0) 22%, rgba(15, 46, 43,.42) 34%, rgba(15, 46, 43,.42) 50%, rgba(15, 46, 43,0) 62%); }
+  .c-text .shade.top { background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 78%, transparent) 0%, color-mix(in srgb, var(--bg) 55%, transparent) 20%, transparent 36%); }
+  .c-text .shade.none { display: none; }
+  .c-text .line { position: absolute; left: var(--gutter); right: var(--gutter); top: 50%; transform: translateY(-50%); margin-top: -230px;
+    text-align: center; font-size: 80px; color: var(--white); text-shadow: var(--shadow-soft); white-space: pre-line; }
+  .c-text .line.small { font-size: 56px; line-height: 1.2; }
+  .c-text .line.lower { margin-top: 420px; }
+  .c-text .line.top { top: var(--safe-top); transform: none; margin-top: 16px; line-height: 1.12; }
+  .c-text .line .w { display: inline-block; }
+  .c-text .marks { position: absolute; inset: 0; }
+</style>
+<div class="c-text layer">
+  <div class="shade"></div>
+  <div class="marks" data-slot="marks"></div>
+  <h2 class="line h-bold" data-slot="text"></h2>
+</div>

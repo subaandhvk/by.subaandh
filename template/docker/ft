@@ -1,0 +1,68 @@
+#!/bin/sh
+# Container entry point: ft <npm script> [args]
+#   ft all example --quality draft      build + render a reel (reels/ is mounted)
+#   ft assets pull example              any npm script: numbers, assets, checklist, stills, test …
+#   ft sh                               a shell inside the image
+#   ft dev                              editing session (the VM): repo at /work, Claude Code Remote Control in tmux
+# Chrome: the pinned headless shell baked into the image.
+CHROME="$(cat /etc/ft-chrome-path 2>/dev/null)"
+export PRODUCER_HEADLESS_SHELL_PATH="$CHROME" PUPPETEER_EXECUTABLE_PATH="$CHROME"
+cmd="${1:-help}"
+[ $# -gt 0 ] && shift
+
+# SSH (git push from the VM): the deploy key is mounted at $HOME/.ssh (/home/dev), but ssh ignores $HOME and reads
+# the passwd home of the user (/home/node), so it found no key and no known_hosts. Link it there; if that is not
+# possible, point git at it.
+if [ -f "$HOME/.ssh/id_ed25519" ]; then
+  pw_home="$(getent passwd "$(id -u)" | cut -d: -f6)"
+  if [ -n "$pw_home" ] && [ "$pw_home" != "$HOME" ] && [ ! -e "$pw_home/.ssh" ]; then
+    ln -s "$HOME/.ssh" "$pw_home/.ssh" 2>/dev/null
+  fi
+  if [ -z "$pw_home" ] || [ ! -f "$pw_home/.ssh/id_ed25519" ]; then
+    export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/id_ed25519 -o UserKnownHostsFile=$HOME/.ssh/known_hosts"
+  fi
+fi
+
+dev() {
+  # The repo is mounted at /work; its dependencies are the image's, linked in (both names are git-ignored).
+  cd /work || { echo "ft dev: mount the repo at /work" >&2; exit 1; }
+  [ -e node_modules ] || ln -s /app/node_modules node_modules
+  [ -e .venv ] || ln -s /app/.venv .venv
+  export PATH="$HOME/.local/bin:$PATH"
+  unset ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN   # Remote Control needs the subscription login, not an API key
+  if ! command -v claude >/dev/null; then
+    echo "ft dev: installing Claude Code into $HOME (persists in the ft-home volume, updates itself)"
+    curl -fsSL https://claude.ai/install.sh | bash || echo "ft dev: Claude Code install failed; retrying next boot" >&2
+  fi
+  # Remote Control in server mode, restarted if it exits (it stops after ~10 min without network, or before the
+  # one-time login). First time: npm run vm -- ssh, then `docker exec -it ft-dev ft login`.
+  tmux new-session -d -s claude -c /work \
+    'while true; do claude remote-control --name ft-editor --spawn=same-dir; echo "remote control stopped; restarting in 30 s"; sleep 30; done'
+  echo "ft dev: Claude Code Remote Control running in tmux session 'claude' (docker exec -it ft-dev tmux attach -t claude)"
+  # Open the preview on the most recently built reel, so the tailnet link shows something right away.
+  latest="$(ls -t reels/*/build/index.html 2>/dev/null | head -1)"
+  if [ -n "$latest" ]; then
+    id="$(basename "$(dirname "$(dirname "$latest")")")"
+    npm run -s preview -- "$id" || echo "ft dev: preview of $id did not start" >&2
+  fi
+  exec tail -f /dev/null
+}
+
+case "$cmd" in
+  help|-h|--help)
+    sed -n '2,7p' "$0" | sed 's/^# \{0,1\}//'
+    echo; echo "npm scripts:"; node -e 'console.log(Object.keys(require("/app/package.json").scripts).join("  "))' ;;
+  sh|bash) exec /bin/bash "$@" ;;
+  dev) dev ;;
+  login)
+    # One-time, interactive: sign in with the Claude subscription, then accept Remote Control and trust /work.
+    export PATH="$HOME/.local/bin:$PATH"
+    unset ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN
+    cd /work && claude auth login && echo "Now accept the prompts once; press Ctrl-C when it says it is waiting." \
+      && claude remote-control --name ft-editor --spawn=same-dir
+    tmux kill-session -t claude 2>/dev/null
+    tmux new-session -d -s claude -c /work \
+      'while true; do claude remote-control --name ft-editor --spawn=same-dir; sleep 30; done'
+    echo "Remote Control restarted in tmux. Open the Claude app → Code: the session is 'ft-editor'." ;;
+  *) exec npm run -s "$cmd" -- "$@" ;;
+esac

@@ -1,0 +1,33 @@
+{
+  "title": "checklist",
+  "description": "✓ / ✗ lines, each appearing on its own sync word. The newest line is the gold focus; earlier ones settle to beige. \"card\": a smoked-glass ledger card in the top third instead (numbered slots, a note under each line, an optional counter), see-through with \"face\": \"under\"; \"shown\" + \"fix_word\" turn every ✗ into a ✓ on a spoken word.",
+  "type": "object",
+  "required": ["items"],
+  "properties": {
+    "title": { "type": "string", "description": "Headline above the list; with \"card\", the small header label of the card (e.g. \"My sheet · audit\")." },
+    "italic_word": { "type": "string", "description": "Word set in Lora italic: in the title, or with \"card\" in the footer." },
+    "card": { "type": "boolean", "description": "A ledger card under the top safe zone: every slot numbered from the start (01, 02 …), each line filling its slot on its sync word. Leaves the face visible under it with \"face\": \"under\"." },
+    "countdown": { "type": "boolean", "description": "With card: slots numbered down (04, 03 … 01) in the order the lines are said, for a countdown." },
+    "counter": { "type": "boolean", "description": "With card: \"1 / 4\" on the card's header, counting the lines as they land." },
+    "shown": { "type": "boolean", "description": "Every line is on screen from the beat's first frame (no build), e.g. to pick up the card of the beat before." },
+    "fix_word": { "type": "string", "description": "Word in vo_line where every ✗ turns into a ✓, one after another (the newest gold)." },
+    "footer": { "type": "string", "description": "With card: one line under the card (Poppins; italic_word in Lora italic), e.g. the fix in three words." },
+    "footer_word": { "type": "string", "description": "Word in vo_line where the footer appears (default: with the beat)." },
+    "items": {
+      "type": "array", "minItems": 1, "maxItems": 5,
+      "items": {
+        "type": "object", "required": ["text", "ok"],
+        "properties": {
+          "text": { "type": "string", "minLength": 1 },
+          "ok": { "type": "boolean", "description": "true = ✓, false = ✗" },
+          "sync_word": { "type": "string", "description": "Word in the beat's vo_line where this line appears." },
+          "note": { "type": "string", "description": "With card: a smaller line under the text (what it meant, in a few words; no figure that is not said)." },
+          "note_word": { "type": "string", "description": "Word in vo_line where the note appears (default: with the line)." },
+          "vo_line": { "type": "string", "description": "This item's own spoken line (then every item has one and the beat none): the lines play in the items' order, from anywhere in the takes." },
+          "placeholder": { "type": "string", "description": "With card: shown dimmed in the empty slot until the line lands, e.g. \"Wait for this one\"." }
+        }
+      }
+    }
+  },
+  "x-reel": { "audio": "vo", "media": "none", "captions": true, "item_sync": "items", "item_words": ["note_word"], "word_props": ["fix_word", "footer_word"] }
+}

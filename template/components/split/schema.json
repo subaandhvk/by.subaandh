@@ -1,0 +1,33 @@
+{
+  "title": "split",
+  "description": "Split screen: the graphic in the top half (a headline that can build word by word, an optional kicker and up to three icon chips on spoken words), your face take in the bottom half. The face panel rises in from the bottom (transition 'split', a slow move, not a hard cut). Captions sit on the seam.",
+  "type": "object",
+  "properties": {
+    "text": { "type": "string", "minLength": 1, "description": "Headline in the top half (white, Poppins)." },
+    "gold_word": { "type": "string", "description": "One word or phrase of text in gold (the screen's one gold focus)." },
+    "italic_word": { "type": "string", "description": "One word or phrase of text in Lora italic (instead of gold_word)." },
+    "build": { "type": "boolean", "description": "Headline words appear as they are said." },
+    "kicker": { "type": "string", "description": "Small taupe line above the headline." },
+    "items": {
+      "type": "array", "maxItems": 3,
+      "description": "Icon chips under the headline, each on its sync word. Cream, never gold.",
+      "items": {
+        "type": "object", "required": ["icon", "label"],
+        "properties": {
+          "icon": { "type": "string", "description": "Icon name from template/runtime/icons.js." },
+          "label": { "type": "string", "minLength": 1 },
+          "sync_word": { "type": "string", "description": "Word in the line where the chip appears." }
+        }
+      }
+    }
+  },
+  "required": ["text"],
+  "x-reel": {
+    "audio": "take",
+    "media": "take",
+    "captions": true,
+    "caption_y": "50%",
+    "item_sync": "items",
+    "transition_in": "split"
+  }
+}

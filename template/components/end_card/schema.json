@@ -1,0 +1,14 @@
+{
+  "title": "end_card",
+  "description": "Closing card (2 s). Money reels must carry small_print 'My own record, not advice.'",
+  "type": "object",
+  "required": ["text"],
+  "properties": {
+    "text": { "type": "string", "minLength": 1 },
+    "gold_word": { "type": "string", "description": "Word in text set in gold." },
+    "tag": { "type": "string", "description": "Small tag under the text, e.g. '@handle · follow for part 2'." },
+    "small_print": { "type": "string", "description": "Bottom line in taupe 28 px." }
+  },
+  "x-reel-note": "With \"loop_end\" (reel or style) the card fades into the hook's first frame over its last 0.55 s.",
+  "x-reel": { "audio": "none", "media": "none", "captions": false, "fixed_duration_s": 2 }
+}

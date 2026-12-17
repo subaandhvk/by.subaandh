@@ -1,0 +1,38 @@
+{
+  "name": "viral-short",
+  "format": "9:16",
+  "made_from": {
+    "described": "2026-12-17",
+    "source": "styles/reference/ali-talking-head.md: three Ali Abdaal vertical reels measured 3 Dec 2026 (structure, rhythm and layout only; no footage, words, music, graphics or colours copied). Reference videos: bucket only, gs://subaandh-editor-assets/references/ali-talking-head/.",
+    "status": "first version, not yet tested on a by.subaandh recording"
+  },
+  "style": {
+    "category": "lifestyle",
+    "face_led": true,
+    "face_share": 0.9,
+    "pace": 2.0,
+    "captions": "box",
+    "punch": [1.0, 1.15, 1.3],
+    "pauses": {
+      "max": 0.3,
+      "keep": 0.15
+    },
+    "skin": "studio",
+    "target_duration_s": 40,
+    "ticks": true,
+    "loop_end": true,
+    "sfx": true
+  },
+  "notes": [
+    "Reel-level defaults for reels/<id>/reel.json (\"style\": \"viral-short\"); a key written in reel.json wins (e.g. \"category\": \"fitness\").",
+    "Face is the base layer (~90 % of the time; references 93-100 %). Graphics go over the face, not instead of it: headlines in the top third, captions on the chest, the face in the middle kept clear.",
+    "Hook on frame 0: a headline built word by word above the head (face_hook with first_frame_text / reveal_s), one word or number in the accent colour. No logo, no intro, no 'Hi, I'm'.",
+    "Captions on every line in a small box on the chest (\"captions\": \"box\"), the word being said lit, the rest dimmed. This turns keyword cards off (timeline.mjs).",
+    "Punch-ins instead of cutaways: three face sizes [1.0, 1.15, 1.3], changed at sentence starts (references used up to 4 levels, max 1.55; the validator allows 1.6).",
+    "Tight speech: pauses over 0.3 s cut to 0.15 s (references: 9 pauses in 10 under 0.16-0.28 s). The picture changes about every 2 s (punch-ins and overlays both count).",
+    "Overlays come and go: a building list (checklist with \"card\": true over the face), a single phrase at the top (text, \"face\": \"under\", \"build\": true, \"position\": \"top\"), a closing question (split).",
+    "Ending: one spoken ask (comment one word, or save), the word in a pill on the end card; the end card fades back into frame 0 (\"loop_end\").",
+    "Sound: the calm set (template/sfx): a soft hit on frame 0, ticks as list lines land, one swell -> unlock per reel at most. No whooshes, glitches, shakes or zoom blur.",
+    "Brand: template/brand.css (proposed 17 Dec 2026, waiting for the owner's OK). The workflow: template/skills/viral-short/SKILL.md."
+  ]
+}

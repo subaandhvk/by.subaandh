@@ -1,0 +1,12 @@
+{
+  "title": "stat",
+  "description": "One big number + label over b-roll. The number is written in reel.json exactly as it should appear.",
+  "type": "object",
+  "required": ["value", "label"],
+  "properties": {
+    "value": { "type": "string", "minLength": 1, "description": "Display string, e.g. '€412' or '31%'. Must come from your records." },
+    "label": { "type": "string", "minLength": 1 },
+    "italic_word": { "type": "string", "description": "Word in label set in Lora italic." }
+  },
+  "x-reel": { "audio": "vo", "media": "broll", "captions": true }
+}

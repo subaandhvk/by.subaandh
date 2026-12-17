@@ -1,0 +1,17 @@
+<style>
+  .c-bar_chart { background: var(--bg); }
+  .c-bar_chart .title { position: absolute; top: 300px; left: var(--gutter); right: var(--gutter); font-size: 70px; color: var(--white); }
+  .c-bar_chart .plot { position: absolute; left: var(--gutter); right: var(--gutter); top: 560px; height: 520px;
+    display: flex; align-items: flex-end; gap: 20px; border-bottom: 3px solid var(--track); }
+  .c-bar_chart .col { flex: 1; height: 100%; position: relative; }
+  .c-bar_chart .bar { position: absolute; left: 0; right: 0; bottom: 0; background: var(--beige); border-radius: 12px 12px 0 0; transform-origin: 50% 100%; }
+  .c-bar_chart .val { position: absolute; left: -20px; right: -20px; text-align: center; font-size: 30px; color: var(--beige); opacity: 0; }
+  .c-bar_chart .lab { position: absolute; left: -20px; right: -20px; top: calc(100% + 14px); text-align: center; font: 400 26px/1.1 var(--font-head); color: var(--taupe); }
+  .c-bar_chart .col.cur .bar { background: var(--gold); }
+  .c-bar_chart .col.cur .val { color: var(--gold); font-size: 36px; }
+  .c-bar_chart .col.cur .lab { color: var(--cream); }
+</style>
+<div class="c-bar_chart layer">
+  <h2 class="title h-bold" data-slot="title"></h2>
+  <div class="plot" data-slot="plot"></div>
+</div>

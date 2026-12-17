@@ -1,0 +1,35 @@
+{
+  "source": "template/tracker/fixture",
+  "layout": {
+    "date_order": "dmy",
+    "nw_history": {
+      "tab": "NW History",
+      "date": "Date",
+      "total": "Total",
+      "mine": "Mine"
+    },
+    "accounts": {
+      "tab": "Accounts",
+      "account": "Account",
+      "balance": "Balance",
+      "class": "Class",
+      "classes": {
+        "Broker B": "Stocks ETF"
+      }
+    },
+    "transactions": {
+      "tab": "Transactions",
+      "date": "Date",
+      "amount": "Amount",
+      "category": "Category",
+      "groups": {
+        "invested": [
+          "Invest"
+        ],
+        "income": [
+          "Salary"
+        ]
+      }
+    }
+  }
+}

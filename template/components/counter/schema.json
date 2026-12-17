@@ -1,0 +1,14 @@
+{
+  "title": "counter",
+  "description": "One big number counting up from → to (both from reel.json). Optional b-roll behind.",
+  "type": "object",
+  "required": ["from", "to"],
+  "properties": {
+    "from": { "type": "number" },
+    "to": { "type": "number" },
+    "label": { "type": "string", "description": "Cream label under the number." },
+    "italic_word": { "type": "string", "description": "Word in label set in Lora italic." },
+    "format": { "type": "object", "description": "Number display: prefix (e.g. €), suffix, decimals, locale, compact (100k).", "properties": { "prefix": {"type":"string"}, "suffix": {"type":"string"}, "decimals": {"type":"integer","minimum":0,"maximum":3}, "locale": {"type":"string"}, "compact": {"type":"boolean"} } }
+  },
+  "x-reel": { "audio": "vo", "media": "broll_optional", "captions": true }
+}

@@ -1,0 +1,30 @@
+<style>
+  /* "face_shade": false on the reel: no gradient over the take (the take's own fade carries the headline). */
+  .no-face-shade .c-face_hook .shade { display: none; }
+  .c-face_hook .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(15, 46, 43,.72) 0%, rgba(15, 46, 43,.35) 26%, rgba(15, 46, 43,0) 42%, rgba(15, 46, 43,0) 70%, rgba(15, 46, 43,.55) 100%); }
+  .c-face_hook .series { position: absolute; top: 232px; left: var(--gutter); font: 600 28px/1 var(--font-head);
+    letter-spacing: .08em; text-transform: uppercase; color: var(--taupe); }
+  .c-face_hook .hook { position: absolute; top: 300px; left: var(--gutter); right: var(--gutter); text-align: center;
+    font-size: 92px; color: var(--white); text-shadow: var(--shadow-soft); }
+  .c-face_hook .hook .accent { font-size: 1.05em; }
+  .c-face_hook .hook.center { top: 50%; transform: translateY(-50%); font-size: 116px; line-height: 1.08; }
+  .c-face_hook .hook .w { display: inline-block; }
+  .c-face_hook .hook.stack .w { display: block; }
+  .c-face_hook .hook.stack.center { font-size: 150px; line-height: 1.0; letter-spacing: -0.01em; }
+  .c-face_hook .hook.stack .w.gold { font-size: 0.82em; margin-top: 0.12em; }
+  /* big_gold: the one gold number set much larger than the words around it */
+  .c-face_hook .hook.big-gold .gold { font-size: 1.75em; line-height: 0.95; vertical-align: -0.08em; }
+  .c-face_hook .sub { position: absolute; left: var(--gutter); right: var(--gutter); top: 1340px; text-align: center;
+    font: 600 50px/1.2 var(--font-head); color: var(--white); text-shadow: var(--shadow-soft); opacity: 0; }
+  /* marks: graphics on spoken words (runtime/marks.js; styles .gtile / .mk-* in compose.mjs). Under the hook text. */
+  .c-face_hook .marks { position: absolute; inset: 0; }
+</style>
+<div class="c-face_hook layer">
+  <div class="shade"></div>
+  <div class="pdim"></div>
+  <div class="marks" data-slot="marks"></div>
+  <div class="series" data-slot="series_label"></div>
+  <h1 class="hook h-bold" data-slot="first_frame_text"></h1>
+  <div class="sub" data-slot="subtext"></div>
+</div>
