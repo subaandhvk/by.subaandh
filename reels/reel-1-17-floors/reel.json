@@ -1,0 +1,177 @@
+{
+  "id": "reel-1-17-floors",
+  "title": "17 floors. Every day.",
+  "style": "viral-short",
+  "category": "thoughts",
+  "face_led": false,
+  "money": false,
+  "target_duration_s": 28,
+  "_cut": "SILENT CUT (17 Dec 2026): every beat is silent with duration_s from the script's word count at 135 WPM. When the voiceover and the home face take arrive: beat 0 becomes face_hook (take \"hook\"), every other beat gets its vo_line from SCRIPT.md and loses duration_s, and text beats get \"build\": true.",
+  "beats": [
+    {
+      "type": "text",
+      "duration_s": 4.5,
+      "broll": [
+        {
+          "file": "escalator.mp4",
+          "in": 0,
+          "out": 4.5
+        }
+      ],
+      "props": {
+        "text": "17 floors.\nEvery day.",
+        "gold_word": "17",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 3.0,
+      "broll": [
+        {
+          "file": "metro_crowd.mp4",
+          "in": 2,
+          "out": 5
+        }
+      ],
+      "props": {
+        "text": "It's not the legs.",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 4.0,
+      "broll": [
+        {
+          "file": "street_exit.mp4",
+          "in": 4,
+          "out": 6
+        },
+        {
+          "file": "stairwell.mp4",
+          "in": 4,
+          "out": 6
+        }
+      ],
+      "props": {
+        "text": "The lift can't do this.",
+        "italic_word": "can't",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 1.5,
+      "broll": [
+        {
+          "file": "floor8.mp4",
+          "in": 3.2,
+          "out": 4.7,
+          "x": 0.56
+        }
+      ],
+      "props": {
+        "text": "Floor 8",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 1.5,
+      "broll": [
+        {
+          "file": "floor12.mp4",
+          "in": 4.6,
+          "out": 6.1,
+          "x": 0.62
+        }
+      ],
+      "props": {
+        "text": "Floor 12",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 2.5,
+      "broll": [
+        {
+          "file": "floor15.mp4",
+          "in": 4.2,
+          "out": 6.7,
+          "x": 0.68
+        }
+      ],
+      "props": {
+        "text": "Floor 15 · almost",
+        "italic_word": "almost",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 2.5,
+      "broll": [
+        {
+          "file": "floor16_door.mp4",
+          "in": 6.0,
+          "out": 8.5,
+          "x": 0.65
+        }
+      ],
+      "props": {
+        "text": "Floor 16",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 3.5,
+      "broll": [
+        {
+          "file": "floor16_door.mp4",
+          "in": 20.8,
+          "out": 24.3
+        }
+      ],
+      "props": {
+        "text": "17 wins\nbefore work.",
+        "gold_word": "17",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "text",
+      "duration_s": 3.0,
+      "broll": [
+        {
+          "file": "floor16_door.mp4",
+          "in": 25.8,
+          "out": 28.8
+        }
+      ],
+      "props": {
+        "text": "Your 17 floors = ?",
+        "position": "top",
+        "shade": "top"
+      }
+    },
+    {
+      "type": "end_card",
+      "duration_s": 2,
+      "props": {
+        "text": "Comment yours",
+        "gold_word": "yours"
+      }
+    }
+  ]
+}

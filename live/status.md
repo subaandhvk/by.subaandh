@@ -18,10 +18,10 @@ Figures the owner has approved, one row per figure and post. Anything not here i
 | id | title | state | posted | views | skip rate | avg watch | saves | sends | follows |
 |---|---|---|---|---|---|---|---|---|---|
 | by-00-example | example spec, not a post | example | – | | | | | | |
-| reel-1-17-floors | Why I ignore this escalator (working) | script draft 4 complete; voiceover later | – | | | | | | |
+| reel-1-17-floors | Why I ignore this escalator (working) | silent cut rendered (28 s); waiting for the home face take + voiceover | – | | | | | | |
 
 ## Next up
-- reel-1-17-floors: owner records the voiceover (SCRIPT.md → Teleprompter), uploads to reels/reel-1-17-floors/vo/.
+- reel-1-17-floors: owner watches the silent cut, films the home face hook, records the voiceover against the cut (SCRIPT.md).
 
 ## Change log
 - 2026-12-17: engine account granted on gs://by_subaandh; reel-1-17-floors footage copied to reels/reel-1-17-floors/takes/.

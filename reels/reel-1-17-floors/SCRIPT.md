@@ -102,4 +102,11 @@ rotated 180°; the 120 fps clips play at normal speed unless we choose slow moti
 - **Pinned comment:** What's your 17 floors? The small hard thing you choose every day 👇
 
 ## Built
-(nothing yet: waiting for the confirmations above and the voiceover)
+- 2026-12-17, **silent cut** (`reel.json`, `"_cut"` explains it): 28.0 s, every beat a silent `text` beat timed from the
+  word count at 135 WPM, the escalator POV holding the face-hook slot. B-roll in `broll/`: hard links to the takes, plus
+  upright copies `floor12.mp4` (rotated 180°) and `floor15.mp4` (rotated 90° counter-clockwise) because those two
+  clips are filmed rotated against their metadata. Shots checked on stills: signs 8, 12, 15, 16 beside the face; the
+  payoff over the door opening (20.8 s in `102042`); the ask over the corridor beyond it. Render:
+  `build/reel-1-17-floors_final.mp4` (not in the bucket yet).
+- Next pass, when the home face take (`takes/hook*.mov`) and the voiceover (`vo/`) arrive: beat 0 → `face_hook`,
+  `vo_line`s from the teleprompter on every other beat, `duration_s` removed, `"build": true` on the text beats.

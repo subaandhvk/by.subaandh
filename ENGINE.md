@@ -71,7 +71,7 @@ dormant list, places, route, sheet, bar_allocation, workout), `reel_graphics.py`
 | reel | state |
 |---|---|
 | `by-00-example` | example spec only (the shape of a viral-short reel); no takes, never posted |
-| `reel-1-17-floors` | raw footage only: 12 phone clips recorded 17 Dec 2026 (755 MB), uploaded by the owner to `gs://by_subaandh/reel-1-17-floors/camera/` and copied 17 Dec (owner's OK) to `reels/reel-1-17-floors/takes/`, where the engine reads them; the originals are left in place. Not yet sorted into face takes and b-roll; no script or reel.json yet |
+| `reel-1-17-floors` | silent cut rendered 17 Dec 2026 (28.0 s, text over the commute footage, voiceover and home face hook to come); script in `SCRIPT.md`. The 12 clips are in `takes/` in the bucket; the reel uses them as b-roll (hard links in `broll/` locally, not pushed) |
 
 ## Next
 
@@ -102,4 +102,8 @@ In order. The choices in brackets are proposals, not decisions.
   `workout`, …; the tracker in `template/tracker/`; pie and orbit marks): candidates for removal once the style settles.
 - The tracker (`npm run numbers`) has no `live/tracker.json` here; a reel with `[[metric]]` tokens fails to build.
 - The VM scripts (`template/cloud/vm/`, `npm run vm`) are ft's, unchanged.
+- B-roll clips have no rotate option: a clip filmed rotated against its metadata (reel-1-17-floors `101946`, upside
+  down; `102031`, sideways) needs an upright copy made with ffmpeg first (found 2026-12-17).
+- Setup on this Mac's network: pip needs the system certificates (`REQUESTS_CA_BUNDLE` / `PIP_CERT`, README →
+  Troubleshooting); with them `./setup.sh` completed on 2026-12-17.
 - Native setup is Mac only (`setup.sh` uses Homebrew); elsewhere use the container.
