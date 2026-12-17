@@ -18,9 +18,11 @@ Figures the owner has approved, one row per figure and post. Anything not here i
 | id | title | state | posted | views | skip rate | avg watch | saves | sends | follows |
 |---|---|---|---|---|---|---|---|---|---|
 | by-00-example | example spec, not a post | example | – | | | | | | |
+| reel-1-17-floors | (title tbd) | footage in bucket, not scripted | – | | | | | | |
 
 ## Next up
-- First real reel: pick the idea and the hook (viral-short skill § 1–2).
+- reel-1-17-floors: sort the 12 clips (face takes vs b-roll), then the script and hook (viral-short skill § 1–3).
 
 ## Change log
+- 2026-12-17: engine account granted on gs://by_subaandh; reel-1-17-floors footage copied to reels/reel-1-17-floors/takes/.
 - 2026-12-17: repo started; viral-short style, proposed brand, bucket `gs://by_subaandh`.

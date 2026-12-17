@@ -71,14 +71,15 @@ dormant list, places, route, sheet, bar_allocation, workout), `reel_graphics.py`
 | reel | state |
 |---|---|
 | `by-00-example` | example spec only (the shape of a viral-short reel); no takes, never posted |
+| `reel-1-17-floors` | raw footage only: 12 phone clips recorded 17 Dec 2026 (755 MB), uploaded by the owner to `gs://by_subaandh/reel-1-17-floors/camera/` and copied 17 Dec (owner's OK) to `reels/reel-1-17-floors/takes/`, where the engine reads them; the originals are left in place. Not yet sorted into face takes and b-roll; no script or reel.json yet |
 
 ## Next
 
 In order. The choices in brackets are proposals, not decisions.
 
-1. Cloud access: grant `ft-engine@subaandh-editor` `roles/storage.objectAdmin` on `gs://by_subaandh` (or create the
-   bucket with `template/cloud/setup.sh subaandh-editor by_subaandh`), owner's OK first; then `npm run assets -- check`.
-2. First real reel end to end: record, build, render, compare against the references (face share, punch rhythm,
+1. ~~Cloud access~~: done 2026-12-17 (owner's OK): `ft-engine@subaandh-editor` has `roles/storage.objectAdmin` on
+   `gs://by_subaandh` (bucket in US, created by the owner, not by setup.sh); the engine account lists it.
+2. First real reel end to end (`reel-1-17-floors`): record, build, render, compare against the references (face share, punch rhythm,
    caption legibility, words per minute after pause cuts).
 3. Brand sign-off; then calibrate `fade_band.py`'s default colour so it lands on `#171513` after the grade.
 4. Caption box in the style's look: the references use a light box with dark words; ours is a charcoal box (84 %)
