@@ -18,10 +18,10 @@ Figures the owner has approved, one row per figure and post. Anything not here i
 | id | title | state | posted | views | skip rate | avg watch | saves | sends | follows |
 |---|---|---|---|---|---|---|---|---|---|
 | by-00-example | example spec, not a post | example | – | | | | | | |
-| reel-1-17-floors | (title tbd) | footage in bucket, not scripted | – | | | | | | |
+| reel-1-17-floors | Why I ignore this escalator (working) | script draft 1, waiting for 3 confirmations + voiceover | – | | | | | | |
 
 ## Next up
-- reel-1-17-floors: sort the 12 clips (face takes vs b-roll), then the script and hook (viral-short skill § 1–3).
+- reel-1-17-floors: owner confirms the reason, floor 17 daily, escalator; records the voiceover (SCRIPT.md).
 
 ## Change log
 - 2026-12-17: engine account granted on gs://by_subaandh; reel-1-17-floors footage copied to reels/reel-1-17-floors/takes/.
